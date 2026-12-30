@@ -1,0 +1,134 @@
+"""Scanner de values : compare les cotes FR à la juste cote Pinnacle (vainqueur du match).
+Un relevé par exécution ; la planification est dans .github/workflows/scan.yml."""
+import csv, json, os, sys, urllib.error, urllib.parse, urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+# --- Réglages ---
+CHAMPIONNATS = ["soccer_epl", "soccer_france_ligue_one", "soccer_spain_la_liga", "basketball_nba"]
+SEUIL = 0.02            # alerte à partir de +2 %
+FRAICHEUR_MAX_S = 300   # écart maximal d'horodatage entre Pinnacle et la cote FR
+FRANCAIS = {"winamax_fr", "betclic_fr", "unibet_fr", "pmu_fr"}
+JOURNAL = Path(__file__).with_name("values.csv")
+
+
+def heure(texte):
+    return datetime.fromisoformat(texte.replace("Z", "+00:00"))
+
+
+def marche_1n2(bookmaker):
+    for m in bookmaker["markets"]:
+        if m["key"] == "h2h":
+            maj = m.get("last_update") or bookmaker.get("last_update")
+            return {o["name"]: o["price"] for o in m["outcomes"]}, heure(maj)
+    return None
+
+
+def chercher_values(matchs, maintenant, seuil=SEUIL):
+    values = []
+    for match in matchs:
+        if heure(match["commence_time"]) <= maintenant:
+            continue  # pas de live
+        books = {b["key"]: b for b in match["bookmakers"]}
+        ref = marche_1n2(books["pinnacle"]) if "pinnacle" in books else None
+        if not ref:
+            continue
+        cotes_ref, maj_ref = ref
+        total = sum(1 / c for c in cotes_ref.values())
+        for cle in FRANCAIS & books.keys():
+            marche = marche_1n2(books[cle])
+            if not marche or abs((marche[1] - maj_ref).total_seconds()) > FRAICHEUR_MAX_S:
+                continue
+            for issue, cote in marche[0].items():
+                if issue not in cotes_ref:
+                    continue
+                proba = (1 / cotes_ref[issue]) / total
+                avantage = cote * proba - 1
+                if avantage >= seuil:
+                    values.append({
+                        "match": f'{match["home_team"]} - {match["away_team"]}',
+                        "debut": match["commence_time"], "book": cle, "pari": issue,
+                        "cote": cote, "juste_cote": round(1 / proba, 3),
+                        "avantage_pct": round(avantage * 100, 2),
+                    })
+    return sorted(values, key=lambda v: -v["avantage_pct"])
+
+
+def relever(cle_api, championnat):
+    params = urllib.parse.urlencode({"apiKey": cle_api, "regions": "fr,eu",
+                                     "markets": "h2h", "oddsFormat": "decimal"})
+    url = f"https://api.the-odds-api.com/v4/sports/{championnat}/odds/?{params}"
+    with urllib.request.urlopen(url, timeout=30) as r:
+        return json.load(r), r.headers.get("x-requests-remaining")
+
+
+def telegram(texte):
+    data = urllib.parse.urlencode({"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": texte}).encode()
+    url = f'https://api.telegram.org/bot{os.environ["TELEGRAM_TOKEN"]}/sendMessage'
+    try:
+        urllib.request.urlopen(url, data, timeout=30)
+        return True
+    except OSError as e:
+        print(f"Envoi Telegram impossible ({type(e).__name__}).")
+        return False
+
+
+def identifiant(v):
+    return (v["match"], v["debut"], v["book"], v["pari"], str(v["cote"]))
+
+
+def deja_signalees():
+    if not JOURNAL.exists():
+        return set()
+    with JOURNAL.open(newline="", encoding="utf-8-sig") as f:
+        return {identifiant(ligne) for ligne in csv.DictReader(f, delimiter=";")}
+
+
+def noter(value):
+    nouveau = not JOURNAL.exists()
+    ligne = {"releve": datetime.now().isoformat(timespec="seconds"), **value}
+    with JOURNAL.open("a", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=ligne, delimiter=";")
+        if nouveau:
+            w.writeheader()
+        w.writerow(ligne)
+
+
+def main():
+    cle_api = os.environ["ODDS_API_KEY"].strip()
+    deja = deja_signalees()
+    reussis, restant, total, echec_envoi = 0, "?", 0, False
+    for championnat in CHAMPIONNATS:
+        try:
+            matchs, restant = relever(cle_api, championnat)
+        except urllib.error.HTTPError as e:
+            print(f"{championnat} : erreur {e.code} (401 = clé refusée ou quota épuisé)")
+            continue
+        except (OSError, ValueError) as e:
+            print(f"{championnat} : {type(e).__name__}")
+            continue
+        reussis += 1
+        values = chercher_values(matchs, datetime.now(timezone.utc))
+        print(f"{championnat} : {len(values)} value(s), {restant} crédits restants")
+        for v in values:
+            if identifiant(v) in deja:
+                continue
+            message = (f'+{v["avantage_pct"]} % | {v["match"]} | {v["pari"]} @ {v["cote"]} '
+                       f'chez {v["book"]} (juste cote {v["juste_cote"]})')
+            print("  " + message)
+            if telegram(message):
+                deja.add(identifiant(v))
+                noter(v)
+                total += 1
+            else:
+                echec_envoi = True
+    if os.getenv("MANUEL") == "true":
+        ok = telegram(f"Scanner OK : {reussis}/{len(CHAMPIONNATS)} championnats relevés, "
+                      f"{total} nouvelle(s) value(s), {restant} crédits restants.")
+        echec_envoi = echec_envoi or not ok
+    if not reussis or echec_envoi:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

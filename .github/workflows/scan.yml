@@ -1,0 +1,30 @@
+name: Scan values
+on:
+  schedule:
+    # Heure UTC : 11h17 et 18h17 à Paris en hiver (1 h de plus en été)
+    - cron: "17 10,17 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: scan
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relevé
+        run: python3 scanner_values.py
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MANUEL: ${{ github.event_name == 'workflow_dispatch' }}
+      - name: Sauvegarde du journal
+        if: always()
+        run: |
+          [ -f values.csv ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add values.csv
+          git diff --cached --quiet || (git commit -m "Journal des values" && git push)
