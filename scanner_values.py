@@ -26,6 +26,19 @@ def marche_1n2(bookmaker):
     return None
 
 
+def probas_justes(cotes):
+    """Retrait de marge par la méthode puissance : p = (1/cote)^k, avec k tel que la somme fasse 1.
+    Retire proportionnellement plus de marge aux outsiders qu'aux favoris."""
+    bas, haut = 0.0, 100.0
+    for _ in range(100):
+        k = (bas + haut) / 2
+        if sum((1 / c) ** k for c in cotes.values()) > 1:
+            bas = k
+        else:
+            haut = k
+    return {issue: (1 / c) ** k for issue, c in cotes.items()}
+
+
 def chercher_values(matchs, maintenant, seuil=SEUIL):
     values = []
     for match in matchs:
@@ -36,7 +49,7 @@ def chercher_values(matchs, maintenant, seuil=SEUIL):
         if not ref:
             continue
         cotes_ref, maj_ref = ref
-        total = sum(1 / c for c in cotes_ref.values())
+        probas = probas_justes(cotes_ref)
         for cle in FRANCAIS & books.keys():
             marche = marche_1n2(books[cle])
             if not marche or abs((marche[1] - maj_ref).total_seconds()) > FRAICHEUR_MAX_S:
@@ -44,7 +57,7 @@ def chercher_values(matchs, maintenant, seuil=SEUIL):
             for issue, cote in marche[0].items():
                 if issue not in cotes_ref:
                     continue
-                proba = (1 / cotes_ref[issue]) / total
+                proba = probas[issue]
                 avantage = cote * proba - 1
                 if avantage >= seuil:
                     values.append({
