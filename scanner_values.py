@@ -69,6 +69,23 @@ def chercher_values(matchs, maintenant, seuil=SEUIL):
     return sorted(values, key=lambda v: -v["avantage_pct"])
 
 
+def diagnostic(matchs, compte):
+    """Par opérateur FR : matchs reçus, matchs écartés car cote trop ancienne, retard maximal."""
+    for match in matchs:
+        books = {b["key"]: b for b in match["bookmakers"]}
+        ref = marche_1n2(books["pinnacle"]) if "pinnacle" in books else None
+        for cle in FRANCAIS:
+            marche = marche_1n2(books[cle]) if cle in books else None
+            if not marche:
+                continue
+            c = compte.setdefault(cle, [0, 0, 0])
+            c[0] += 1
+            if ref:
+                retard = abs((marche[1] - ref[1]).total_seconds())
+                c[1] += retard > FRAICHEUR_MAX_S
+                c[2] = max(c[2], round(retard / 60))
+
+
 def relever(cle_api, championnat):
     params = urllib.parse.urlencode({"apiKey": cle_api, "regions": "fr,eu",
                                      "markets": "h2h", "oddsFormat": "decimal"})
@@ -137,6 +154,7 @@ def main():
     deja = deja_signalees()
     reussis, restant, total, echec_envoi = 0, "?", 0, False
     toutes = []
+    compte = {}
     for championnat in CHAMPIONNATS:
         try:
             matchs, restant = relever(cle_api, championnat)
@@ -147,6 +165,7 @@ def main():
             print(f"{championnat} : {type(e).__name__}")
             continue
         reussis += 1
+        diagnostic(matchs, compte)
         ecarts = chercher_values(matchs, datetime.now(timezone.utc), seuil=-1)
         for v in ecarts:
             v["championnat"] = championnat
@@ -171,7 +190,10 @@ def main():
     clv.suivre(toutes, maintenant)
     bilan = (f"Relevé : {reussis}/{len(CHAMPIONNATS)} championnats, {len(toutes)} cotes comparées, "
              f"{total} nouvelle(s) value(s), {restant} crédits restants.")
-    texte = "\n\n".join([bilan, clv.bilan(maintenant), *resume(toutes)])
+    couverture = "\n".join(
+        f"{b.removesuffix('_fr')} : {c[0]} matchs, {c[1]} écartés (retard max {c[2]} min)"
+        for b in sorted(FRANCAIS) for c in [compte.get(b, [0, 0, 0])])
+    texte = "\n\n".join([bilan, couverture, clv.bilan(maintenant), *resume(toutes)])
     print(texte)
     if not telegram(texte):
         echec_envoi = True
