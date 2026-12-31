@@ -69,6 +69,18 @@ def chercher_values(matchs, maintenant, seuil=SEUIL):
     return sorted(values, key=lambda v: -v["avantage_pct"])
 
 
+def tennis_en_cours(cle_api):
+    """Tournois de tennis ouverts aux paris (appel non décompté du quota)."""
+    url = "https://api.the-odds-api.com/v4/sports/?" + urllib.parse.urlencode({"apiKey": cle_api})
+    try:
+        with urllib.request.urlopen(url, timeout=30) as r:
+            return [sp["key"] for sp in json.load(r)
+                    if sp["key"].startswith("tennis_") and sp.get("active") and not sp.get("has_outrights")]
+    except (OSError, ValueError) as e:
+        print(f"Tennis : liste indisponible ({type(e).__name__})")
+        return []
+
+
 def diagnostic(matchs, compte):
     """Par opérateur FR : matchs reçus, matchs écartés car cote trop ancienne, retard maximal."""
     for match in matchs:
@@ -155,7 +167,8 @@ def main():
     reussis, restant, total, echec_envoi = 0, "?", 0, False
     toutes = []
     compte = {}
-    for championnat in CHAMPIONNATS:
+    championnats = CHAMPIONNATS + tennis_en_cours(cle_api)
+    for championnat in championnats:
         try:
             matchs, restant = relever(cle_api, championnat)
         except urllib.error.HTTPError as e:
@@ -188,7 +201,7 @@ def main():
     import clv
     maintenant = datetime.now(timezone.utc)
     clv.suivre(toutes, maintenant)
-    bilan = (f"Relevé : {reussis}/{len(CHAMPIONNATS)} championnats, {len(toutes)} cotes comparées, "
+    bilan = (f"Relevé : {reussis}/{len(championnats)} championnats, {len(toutes)} cotes comparées, "
              f"{total} nouvelle(s) value(s), {restant} crédits restants.")
     couverture = "\n".join(
         f"{b.removesuffix('_fr')} : {c[0]} matchs, {c[1]} écartés (retard max {c[2]} min)"
