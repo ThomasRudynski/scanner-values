@@ -6,7 +6,7 @@ from pathlib import Path
 
 # --- Réglages ---
 CHAMPIONNATS = ["soccer_epl", "soccer_france_ligue_one", "soccer_spain_la_liga"]
-MARCHES = {"soccer_epl": "h2h,totals"}  # "h2h" seul ailleurs
+MARCHES = {}  # ex. {"soccer_epl": "h2h,totals"} ; "h2h" seul par défaut (totaux FR quasi absents de l'API)
 SEUIL = 0.02            # alerte à partir de +2 %
 FRAICHEUR_MAX_S = 300   # écart maximal d'horodatage entre Pinnacle et la cote FR
 FRANCAIS = {"winamax_fr", "betclic_fr", "unibet_fr", "pmu_fr"}
