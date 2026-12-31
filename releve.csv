@@ -1,523 +1,708 @@
 ﻿match;debut;book;pari;cote;juste_cote;avantage_pct;championnat
 Angers - Paris Saint Germain;2027-01-16T16:15:00Z;winamax_fr;Paris Saint Germain;1.18;1.19;-0.81;soccer_france_ligue_one
-New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;winamax_fr;Los Angeles Lakers;1.15;1.166;-1.34;basketball_nba
-Real Madrid - Getafe;2027-01-03T15:15:00Z;winamax_fr;Real Madrid;1.08;1.098;-1.61;soccer_spain_la_liga
+Real Madrid - Levante;2027-01-09T20:00:00Z;pmu_fr;Real Madrid;1.06;1.07;-0.9;soccer_spain_la_liga
+Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;pmu_fr;Atlético Madrid;1.71;1.733;-1.31;soccer_spain_la_liga
+New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;winamax_fr;Los Angeles Lakers;1.15;1.167;-1.48;basketball_nba
 Real Madrid - Getafe;2027-01-03T15:15:00Z;unibet_fr;Real Madrid;1.08;1.098;-1.61;soccer_spain_la_liga
+Real Madrid - Getafe;2027-01-03T15:15:00Z;winamax_fr;Real Madrid;1.08;1.098;-1.61;soccer_spain_la_liga
 Angers - Paris Saint Germain;2027-01-16T16:15:00Z;pmu_fr;Paris Saint Germain;1.17;1.19;-1.65;soccer_france_ligue_one
 Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;winamax_fr;Atlético Madrid;1.2;1.222;-1.83;soccer_spain_la_liga
-Real Madrid - Levante;2027-01-09T20:00:00Z;winamax_fr;Real Madrid;1.05;1.07;-1.83;soccer_spain_la_liga
+Real Madrid - Levante;2027-01-09T20:00:00Z;betclic_fr;Real Madrid;1.05;1.07;-1.83;soccer_spain_la_liga
 Real Madrid - Levante;2027-01-09T20:00:00Z;unibet_fr;Real Madrid;1.05;1.07;-1.83;soccer_spain_la_liga
+Real Madrid - Levante;2027-01-09T20:00:00Z;winamax_fr;Real Madrid;1.05;1.07;-1.83;soccer_spain_la_liga
+Arsenal - Ipswich Town;2027-01-02T15:00:00Z;pmu_fr;Arsenal;1.17;1.194;-1.99;soccer_epl
 CA Osasuna - Barcelona;2027-01-10T20:00:00Z;winamax_fr;Barcelona;1.24;1.265;-2.0;soccer_spain_la_liga
+Málaga - Elche CF;2027-01-03T17:30:00Z;pmu_fr;Elche CF;2.7;2.755;-2.01;soccer_spain_la_liga
 Auxerre - Troyes;2027-01-16T19:45:00Z;pmu_fr;Troyes;2.55;2.604;-2.06;soccer_france_ligue_one
 Paris FC - Le Havre;2027-01-03T16:15:00Z;winamax_fr;Paris FC;1.33;1.36;-2.2;soccer_france_ligue_one
 Toulouse - Angers;2027-01-02T20:00:00Z;pmu_fr;Toulouse;1.49;1.525;-2.29;soccer_france_ligue_one
+Alavés - Real Sociedad;2027-01-10T13:00:00Z;pmu_fr;Alavés;2.3;2.357;-2.4;soccer_spain_la_liga
+Real Madrid - Getafe;2027-01-03T15:15:00Z;pmu_fr;Real Madrid;1.07;1.098;-2.52;soccer_spain_la_liga
 Nottingham Forest - Fulham;2027-01-02T15:00:00Z;winamax_fr;Nottingham Forest;1.88;1.929;-2.53;soccer_epl
+Sevilla - Celta Vigo;2027-01-11T20:00:00Z;pmu_fr;Sevilla;1.88;1.93;-2.58;soccer_spain_la_liga
 Sevilla - Celta Vigo;2027-01-11T20:00:00Z;winamax_fr;Sevilla;1.88;1.93;-2.58;soccer_spain_la_liga
 Lorient - Auxerre;2027-01-02T20:00:00Z;winamax_fr;Draw;3.9;4.01;-2.75;soccer_france_ligue_one
-Espanyol - Barcelona;2027-01-02T20:00:00Z;winamax_fr;Barcelona;1.15;1.183;-2.81;soccer_spain_la_liga
 Espanyol - Barcelona;2027-01-02T20:00:00Z;unibet_fr;Barcelona;1.15;1.183;-2.81;soccer_spain_la_liga
+Espanyol - Barcelona;2027-01-02T20:00:00Z;winamax_fr;Barcelona;1.15;1.183;-2.81;soccer_spain_la_liga
 Arsenal - Ipswich Town;2027-01-02T15:00:00Z;winamax_fr;Arsenal;1.16;1.194;-2.82;soccer_epl
 Liverpool - Coventry City;2027-01-02T15:00:00Z;winamax_fr;Liverpool;1.23;1.266;-2.86;soccer_epl
 Lorient - Auxerre;2027-01-02T20:00:00Z;pmu_fr;Lorient;1.7;1.752;-2.98;soccer_france_ligue_one
 RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;pmu_fr;Paris Saint Germain;1.6;1.649;-2.98;soccer_france_ligue_one
+Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;pmu_fr;Real Sociedad;1.63;1.68;-2.98;soccer_spain_la_liga
 Levante - Valencia;2027-01-02T15:15:00Z;winamax_fr;Draw;3.35;3.457;-3.1;soccer_spain_la_liga
+Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;winamax_fr;San Antonio Spurs;1.26;1.301;-3.18;basketball_nba
+New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;betclic_fr;Los Angeles Lakers;1.13;1.167;-3.19;basketball_nba
 Nice - Le Havre;2027-01-16T19:45:00Z;pmu_fr;Nice;1.5;1.55;-3.2;soccer_france_ligue_one
-Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;winamax_fr;Cleveland Cavaliers;1.17;1.209;-3.22;basketball_nba
-Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;unibet_fr;Cleveland Cavaliers;1.17;1.209;-3.22;basketball_nba
-Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;winamax_fr;San Antonio Spurs;1.26;1.303;-3.29;basketball_nba
+Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;betclic_fr;Cleveland Cavaliers;1.17;1.209;-3.21;basketball_nba
+Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;unibet_fr;Cleveland Cavaliers;1.17;1.209;-3.21;basketball_nba
+Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;winamax_fr;Cleveland Cavaliers;1.17;1.209;-3.21;basketball_nba
+Real Madrid - Getafe;2027-01-03T15:15:00Z;betclic_fr;Real Madrid;1.06;1.098;-3.43;soccer_spain_la_liga
 Minnesota Timberwolves - Denver Nuggets;2026-12-31T21:10:00Z;pmu_fr;Denver Nuggets;1.72;1.783;-3.52;basketball_nba
-Arsenal - Ipswich Town;2027-01-02T15:00:00Z;pmu_fr;Arsenal;1.15;1.194;-3.66;soccer_epl
-Real Madrid - Levante;2027-01-09T20:00:00Z;pmu_fr;Real Madrid;1.03;1.07;-3.7;soccer_spain_la_liga
+Villarreal - Sevilla;2027-01-03T13:00:00Z;pmu_fr;Villarreal;1.88;1.949;-3.55;soccer_spain_la_liga
+Real Betis - Alavés;2027-01-04T20:00:00Z;pmu_fr;Real Betis;1.68;1.743;-3.61;soccer_spain_la_liga
+Liverpool - Coventry City;2027-01-02T15:00:00Z;pmu_fr;Liverpool;1.22;1.266;-3.65;soccer_epl
+Espanyol - Barcelona;2027-01-02T20:00:00Z;pmu_fr;Barcelona;1.14;1.183;-3.65;soccer_spain_la_liga
+Espanyol - Barcelona;2027-01-02T20:00:00Z;betclic_fr;Barcelona;1.14;1.183;-3.65;soccer_spain_la_liga
+Paris FC - Le Havre;2027-01-03T16:15:00Z;betclic_fr;Paris FC;1.31;1.36;-3.67;soccer_france_ligue_one
+Espanyol - Real Betis;2027-01-10T15:15:00Z;pmu_fr;Draw;3.55;3.686;-3.7;soccer_spain_la_liga
 Nice - Le Havre;2027-01-16T19:45:00Z;winamax_fr;Nice;1.49;1.55;-3.84;soccer_france_ligue_one
-New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;unibet_fr;Los Angeles Lakers;1.12;1.166;-3.91;basketball_nba
+Nottingham Forest - Hull City;2027-01-05T19:30:00Z;betclic_fr;Nottingham Forest;1.55;1.613;-3.91;soccer_epl
 Brest - Marseille;2027-01-02T16:00:00Z;winamax_fr;Draw;3.65;3.799;-3.93;soccer_france_ligue_one
-Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;winamax_fr;Strasbourg;1.7;1.77;-3.97;soccer_france_ligue_one
+Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;betclic_fr;San Antonio Spurs;1.25;1.301;-3.94;basketball_nba
+Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;unibet_fr;San Antonio Spurs;1.25;1.301;-3.94;basketball_nba
 Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;pmu_fr;Strasbourg;1.7;1.77;-3.97;soccer_france_ligue_one
-Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;winamax_fr;Indiana Pacers;1.64;1.709;-4.05;basketball_nba
-Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;unibet_fr;San Antonio Spurs;1.25;1.303;-4.06;basketball_nba
+Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;winamax_fr;Strasbourg;1.7;1.77;-3.97;soccer_france_ligue_one
+Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;betclic_fr;Atlanta Hawks;1.21;1.261;-4.02;basketball_nba
+Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;winamax_fr;Atlanta Hawks;1.21;1.261;-4.02;basketball_nba
+New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;unibet_fr;Los Angeles Lakers;1.12;1.167;-4.05;basketball_nba
+Nottingham Forest - Fulham;2027-01-02T15:00:00Z;pmu_fr;Nottingham Forest;1.85;1.929;-4.08;soccer_epl
+Chelsea - Newcastle United;2027-01-03T14:00:00Z;pmu_fr;Chelsea;1.75;1.825;-4.09;soccer_epl
 Toulouse - Angers;2027-01-02T20:00:00Z;winamax_fr;Draw;4.8;5.005;-4.1;soccer_france_ligue_one
 Lille - Strasbourg;2027-01-03T16:15:00Z;winamax_fr;Lille;1.9;1.983;-4.18;soccer_france_ligue_one
-Paris FC - Le Havre;2027-01-03T16:15:00Z;unibet_fr;Paris FC;1.3;1.36;-4.4;soccer_france_ligue_one
+Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;pmu_fr;Atlético Madrid;1.17;1.222;-4.28;soccer_spain_la_liga
+Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;betclic_fr;Atlético Madrid;1.17;1.222;-4.28;soccer_spain_la_liga
+CA Osasuna - Barcelona;2027-01-10T20:00:00Z;pmu_fr;Barcelona;1.21;1.265;-4.37;soccer_spain_la_liga
+CA Osasuna - Barcelona;2027-01-10T20:00:00Z;betclic_fr;Barcelona;1.21;1.265;-4.37;soccer_spain_la_liga
 Paris FC - Le Havre;2027-01-03T16:15:00Z;pmu_fr;Paris FC;1.3;1.36;-4.4;soccer_france_ligue_one
+Paris FC - Le Havre;2027-01-03T16:15:00Z;unibet_fr;Paris FC;1.3;1.36;-4.4;soccer_france_ligue_one
+Espanyol - Real Betis;2027-01-10T15:15:00Z;pmu_fr;Espanyol;3.05;3.192;-4.44;soccer_spain_la_liga
+Valencia - Málaga;2027-01-10T15:15:00Z;pmu_fr;Valencia;1.63;1.706;-4.47;soccer_spain_la_liga
 AS Monaco - Brest;2027-01-17T16:15:00Z;winamax_fr;AS Monaco;1.6;1.675;-4.5;soccer_france_ligue_one
-Nottingham Forest - Hull City;2027-01-05T19:30:00Z;winamax_fr;Nottingham Forest;1.54;1.613;-4.53;soccer_epl
 Nottingham Forest - Hull City;2027-01-05T19:30:00Z;unibet_fr;Nottingham Forest;1.54;1.613;-4.53;soccer_epl
+Nottingham Forest - Hull City;2027-01-05T19:30:00Z;winamax_fr;Nottingham Forest;1.54;1.613;-4.53;soccer_epl
 Lyon - Lorient;2027-01-17T19:45:00Z;winamax_fr;Lyon;1.8;1.886;-4.54;soccer_france_ligue_one
 Villarreal - Sevilla;2027-01-03T13:00:00Z;winamax_fr;Villarreal;1.86;1.949;-4.57;soccer_spain_la_liga
 Leeds United - Everton;2027-01-01T20:00:00Z;winamax_fr;Draw;3.6;3.773;-4.58;soccer_epl
+Nottingham Forest - Fulham;2027-01-02T15:00:00Z;betclic_fr;Nottingham Forest;1.84;1.929;-4.6;soccer_epl
 Nottingham Forest - Fulham;2027-01-02T15:00:00Z;unibet_fr;Nottingham Forest;1.84;1.929;-4.6;soccer_epl
-Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;unibet_fr;Indiana Pacers;1.63;1.709;-4.63;basketball_nba
 Minnesota Timberwolves - Denver Nuggets;2026-12-31T21:10:00Z;winamax_fr;Denver Nuggets;1.7;1.783;-4.64;basketball_nba
 Elche CF - Getafe;2027-01-08T20:00:00Z;winamax_fr;Draw;3.15;3.304;-4.66;soccer_spain_la_liga
-Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;winamax_fr;Atlanta Hawks;1.21;1.27;-4.71;basketball_nba
+Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;pmu_fr;Real Racing Club de Santander;4.25;4.461;-4.73;soccer_spain_la_liga
+Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;pmu_fr;Athletic Bilbao;1.68;1.764;-4.75;soccer_spain_la_liga
 Brentford - Crystal Palace;2027-01-02T15:00:00Z;winamax_fr;Brentford;1.58;1.659;-4.77;soccer_epl
-New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;pmu_fr;Los Angeles Lakers;1.11;1.166;-4.77;basketball_nba
 RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;unibet_fr;Paris Saint Germain;1.57;1.649;-4.8;soccer_france_ligue_one
+Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;unibet_fr;Atlanta Hawks;1.2;1.261;-4.82;basketball_nba
 Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;winamax_fr;Manchester City;1.64;1.723;-4.83;soccer_epl
+New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;pmu_fr;Los Angeles Lakers;1.11;1.167;-4.9;basketball_nba
 Toulouse - Angers;2027-01-02T20:00:00Z;winamax_fr;Toulouse;1.45;1.525;-4.91;soccer_france_ligue_one
 Le Mans FC - Lyon;2027-01-03T14:00:00Z;winamax_fr;Draw;3.6;3.786;-4.91;soccer_france_ligue_one
+Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;pmu_fr;Deportivo La Coruña;4.1;4.314;-4.97;soccer_spain_la_liga
+Angers - Paris Saint Germain;2027-01-16T16:15:00Z;betclic_fr;Paris Saint Germain;1.13;1.19;-5.01;soccer_france_ligue_one
 Angers - Paris Saint Germain;2027-01-16T16:15:00Z;unibet_fr;Paris Saint Germain;1.13;1.19;-5.01;soccer_france_ligue_one
 Valencia - Málaga;2027-01-10T15:15:00Z;winamax_fr;Valencia;1.62;1.706;-5.05;soccer_spain_la_liga
 Espanyol - Real Betis;2027-01-10T15:15:00Z;winamax_fr;Draw;3.5;3.686;-5.06;soccer_spain_la_liga
 Sunderland - Hull City;2027-01-02T15:00:00Z;winamax_fr;Sunderland;1.96;2.065;-5.09;soccer_epl
-Paris FC - Toulouse;2027-01-17T14:00:00Z;winamax_fr;Paris FC;1.64;1.728;-5.09;soccer_france_ligue_one
 Paris FC - Toulouse;2027-01-17T14:00:00Z;pmu_fr;Paris FC;1.64;1.728;-5.09;soccer_france_ligue_one
-Leeds United - Everton;2027-01-01T20:00:00Z;winamax_fr;Leeds United;1.78;1.876;-5.14;soccer_epl
+Paris FC - Toulouse;2027-01-17T14:00:00Z;winamax_fr;Paris FC;1.64;1.728;-5.09;soccer_france_ligue_one
+Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;pmu_fr;Brighton and Hove Albion;1.77;1.865;-5.1;soccer_epl
 Leeds United - Everton;2027-01-01T20:00:00Z;unibet_fr;Leeds United;1.78;1.876;-5.14;soccer_epl
+Leeds United - Everton;2027-01-01T20:00:00Z;winamax_fr;Leeds United;1.78;1.876;-5.14;soccer_epl
 Sunderland - Hull City;2027-01-02T15:00:00Z;winamax_fr;Draw;3.35;3.533;-5.19;soccer_epl
-Liverpool - Coventry City;2027-01-02T15:00:00Z;pmu_fr;Liverpool;1.2;1.266;-5.23;soccer_epl
+Minnesota Timberwolves - Denver Nuggets;2026-12-31T21:10:00Z;betclic_fr;Denver Nuggets;1.69;1.783;-5.21;basketball_nba
+Liverpool - Coventry City;2027-01-02T15:00:00Z;betclic_fr;Liverpool;1.2;1.266;-5.23;soccer_epl
 Marseille - Lille;2027-01-15T19:45:00Z;pmu_fr;Lille;3.05;3.219;-5.26;soccer_france_ligue_one
 Oklahoma City Thunder - Miami Heat;2027-01-01T01:10:00Z;winamax_fr;Oklahoma City Thunder;1.72;1.816;-5.29;basketball_nba
+Arsenal - Ipswich Town;2027-01-02T15:00:00Z;betclic_fr;Arsenal;1.13;1.194;-5.34;soccer_epl
 Arsenal - Ipswich Town;2027-01-02T15:00:00Z;unibet_fr;Arsenal;1.13;1.194;-5.34;soccer_epl
 Brest - Marseille;2027-01-02T16:00:00Z;unibet_fr;Brest;2.6;2.747;-5.34;soccer_france_ligue_one
 Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;winamax_fr;Atlético Madrid;1.64;1.733;-5.35;soccer_spain_la_liga
-Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;pmu_fr;Atlético Madrid;1.64;1.733;-5.35;soccer_spain_la_liga
+Brentford - Crystal Palace;2027-01-02T15:00:00Z;pmu_fr;Brentford;1.57;1.659;-5.38;soccer_epl
 RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;winamax_fr;Paris Saint Germain;1.56;1.649;-5.4;soccer_france_ligue_one
-Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;unibet_fr;Atlanta Hawks;1.2;1.27;-5.5;basketball_nba
+Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;pmu_fr;Manchester City;1.63;1.723;-5.41;soccer_epl
+Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;betclic_fr;Indiana Pacers;1.64;1.734;-5.41;basketball_nba
+Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;winamax_fr;Indiana Pacers;1.64;1.734;-5.41;basketball_nba
 Troyes - Rennes;2027-01-02T20:00:00Z;pmu_fr;Rennes;1.94;2.055;-5.58;soccer_france_ligue_one
 Villarreal - Sevilla;2027-01-03T13:00:00Z;unibet_fr;Villarreal;1.84;1.949;-5.6;soccer_spain_la_liga
-Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;pmu_fr;San Antonio Spurs;1.23;1.303;-5.6;basketball_nba
+Oklahoma City Thunder - Miami Heat;2027-01-01T01:10:00Z;betclic_fr;Miami Heat;2.1;2.225;-5.63;basketball_nba
 Oklahoma City Thunder - Miami Heat;2027-01-01T01:10:00Z;winamax_fr;Miami Heat;2.1;2.225;-5.63;basketball_nba
+Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;betclic_fr;Brighton and Hove Albion;1.76;1.865;-5.64;soccer_epl
 Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;winamax_fr;Brighton and Hove Albion;1.76;1.865;-5.64;soccer_epl
+Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;pmu_fr;Athletic Bilbao;1.88;1.992;-5.64;soccer_spain_la_liga
 Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;winamax_fr;Athletic Bilbao;1.88;1.992;-5.64;soccer_spain_la_liga
 Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;winamax_fr;Celta Vigo;1.88;1.993;-5.66;soccer_spain_la_liga
+Sunderland - Liverpool;2027-01-05T20:15:00Z;betclic_fr;Liverpool;1.63;1.728;-5.68;soccer_epl
 Troyes - Rennes;2027-01-02T20:00:00Z;winamax_fr;Draw;3.85;4.082;-5.68;soccer_france_ligue_one
-Sevilla - Celta Vigo;2027-01-11T20:00:00Z;pmu_fr;Sevilla;1.82;1.93;-5.69;soccer_spain_la_liga
+Sevilla - Celta Vigo;2027-01-11T20:00:00Z;betclic_fr;Sevilla;1.82;1.93;-5.69;soccer_spain_la_liga
 Chelsea - Newcastle United;2027-01-03T14:00:00Z;winamax_fr;Chelsea;1.72;1.825;-5.74;soccer_epl
 Le Mans FC - Lyon;2027-01-03T14:00:00Z;pmu_fr;Le Mans FC;3.75;3.979;-5.76;soccer_france_ligue_one
 Lille - Strasbourg;2027-01-03T16:15:00Z;winamax_fr;Draw;3.6;3.82;-5.77;soccer_france_ligue_one
 Minnesota Timberwolves - Denver Nuggets;2026-12-31T21:10:00Z;unibet_fr;Denver Nuggets;1.68;1.783;-5.77;basketball_nba
+Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;pmu_fr;Deportivo La Coruña;2.33;2.473;-5.78;soccer_spain_la_liga
 Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;winamax_fr;Athletic Bilbao;1.66;1.764;-5.88;soccer_spain_la_liga
+Leeds United - Everton;2027-01-01T20:00:00Z;pmu_fr;Draw;3.55;3.773;-5.9;soccer_epl
 Real Betis - Alavés;2027-01-04T20:00:00Z;winamax_fr;Draw;4.2;4.464;-5.91;soccer_spain_la_liga
+Bournemouth - Aston Villa;2027-01-02T17:30:00Z;pmu_fr;Aston Villa;2.85;3.031;-5.96;soccer_epl
 Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;winamax_fr;Real Sociedad;1.58;1.68;-5.96;soccer_spain_la_liga
+Levante - Valencia;2027-01-02T15:15:00Z;betclic_fr;Draw;3.25;3.457;-5.99;soccer_spain_la_liga
+Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;unibet_fr;Indiana Pacers;1.63;1.734;-5.99;basketball_nba
 Liverpool - Coventry City;2027-01-02T15:00:00Z;unibet_fr;Liverpool;1.19;1.266;-6.02;soccer_epl
+Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;betclic_fr;Orlando Magic;2.22;2.363;-6.04;basketball_nba
+Villarreal - Sevilla;2027-01-03T13:00:00Z;betclic_fr;Villarreal;1.83;1.949;-6.11;soccer_spain_la_liga
+Bournemouth - Aston Villa;2027-01-02T17:30:00Z;pmu_fr;Bournemouth;2.25;2.397;-6.12;soccer_epl
 Lyon - Lorient;2027-01-17T19:45:00Z;pmu_fr;Lyon;1.77;1.886;-6.14;soccer_france_ligue_one
-Nottingham Forest - Fulham;2027-01-02T15:00:00Z;pmu_fr;Nottingham Forest;1.81;1.929;-6.16;soccer_epl
+Crystal Palace - Chelsea;2027-01-06T19:30:00Z;betclic_fr;Chelsea;1.72;1.833;-6.16;soccer_epl
 Rennes - RC Lens;2027-01-16T19:45:00Z;pmu_fr;RC Lens;3.0;3.197;-6.17;soccer_france_ligue_one
-Real Madrid - Getafe;2027-01-03T15:15:00Z;pmu_fr;Real Madrid;1.03;1.098;-6.17;soccer_spain_la_liga
-Espanyol - Barcelona;2027-01-02T20:00:00Z;pmu_fr;Barcelona;1.11;1.183;-6.19;soccer_spain_la_liga
+Elche CF - Getafe;2027-01-08T20:00:00Z;pmu_fr;Draw;3.1;3.304;-6.17;soccer_spain_la_liga
+Leeds United - Everton;2027-01-01T20:00:00Z;betclic_fr;Leeds United;1.76;1.876;-6.2;soccer_epl
+Toulouse - Angers;2027-01-02T20:00:00Z;betclic_fr;Toulouse;1.43;1.525;-6.22;soccer_france_ligue_one
 Toulouse - Angers;2027-01-02T20:00:00Z;unibet_fr;Toulouse;1.43;1.525;-6.22;soccer_france_ligue_one
+Arsenal - Brentford;2027-01-05T19:30:00Z;betclic_fr;Arsenal;1.49;1.589;-6.25;soccer_epl
 Sunderland - Liverpool;2027-01-05T20:15:00Z;unibet_fr;Liverpool;1.62;1.728;-6.26;soccer_epl
 Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;winamax_fr;Draw;4.3;4.587;-6.26;soccer_spain_la_liga
-Chelsea - Newcastle United;2027-01-03T14:00:00Z;pmu_fr;Chelsea;1.71;1.825;-6.29;soccer_epl
 Brighton and Hove Albion - Bournemouth;2027-01-05T19:30:00Z;unibet_fr;Brighton and Hove Albion;1.64;1.75;-6.29;soccer_epl
+Brighton and Hove Albion - Bournemouth;2027-01-05T19:30:00Z;betclic_fr;Brighton and Hove Albion;1.64;1.75;-6.29;soccer_epl
+Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;pmu_fr;Tottenham Hotspur;4.6;4.912;-6.35;soccer_epl
 Valencia - Málaga;2027-01-10T15:15:00Z;winamax_fr;Draw;3.9;4.164;-6.35;soccer_spain_la_liga
-Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;pmu_fr;Indiana Pacers;1.6;1.709;-6.39;basketball_nba
+Málaga - Elche CF;2027-01-03T17:30:00Z;betclic_fr;Elche CF;2.58;2.755;-6.37;soccer_spain_la_liga
+Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;pmu_fr;Atlanta Hawks;1.18;1.261;-6.4;basketball_nba
 AS Monaco - Nice;2027-01-02T20:00:00Z;winamax_fr;Draw;3.7;3.953;-6.41;soccer_france_ligue_one
 Lorient - Auxerre;2027-01-02T20:00:00Z;winamax_fr;Lorient;1.64;1.752;-6.41;soccer_france_ligue_one
 Lorient - Auxerre;2027-01-02T20:00:00Z;winamax_fr;Auxerre;5.2;5.557;-6.42;soccer_france_ligue_one
 Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;unibet_fr;Athletic Bilbao;1.65;1.764;-6.45;soccer_spain_la_liga
+Minnesota Timberwolves - Denver Nuggets;2026-12-31T21:10:00Z;betclic_fr;Minnesota Timberwolves;2.13;2.277;-6.47;basketball_nba
+Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;betclic_fr;Atlético Madrid;1.62;1.733;-6.5;soccer_spain_la_liga
+Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;betclic_fr;Real Sociedad;1.57;1.68;-6.55;soccer_spain_la_liga
 Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;unibet_fr;Real Sociedad;1.57;1.68;-6.55;soccer_spain_la_liga
-Brentford - Crystal Palace;2027-01-02T15:00:00Z;pmu_fr;Brentford;1.55;1.659;-6.58;soccer_epl
+Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;betclic_fr;Manchester City;1.61;1.723;-6.57;soccer_epl
+Brentford - Crystal Palace;2027-01-02T15:00:00Z;betclic_fr;Brentford;1.55;1.659;-6.58;soccer_epl
+Sunderland - Hull City;2027-01-02T15:00:00Z;pmu_fr;Draw;3.3;3.533;-6.6;soccer_epl
 AS Monaco - Nice;2027-01-02T20:00:00Z;winamax_fr;AS Monaco;1.88;2.013;-6.6;soccer_france_ligue_one
-Villarreal - Sevilla;2027-01-03T13:00:00Z;pmu_fr;Villarreal;1.82;1.949;-6.63;soccer_spain_la_liga
+Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;pmu_fr;Rayo Vallecano;2.9;3.105;-6.61;soccer_spain_la_liga
+RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;betclic_fr;Paris Saint Germain;1.54;1.649;-6.62;soccer_france_ligue_one
 Marseille - Lille;2027-01-15T19:45:00Z;pmu_fr;Marseille;2.23;2.389;-6.64;soccer_france_ligue_one
 Alavés - Real Sociedad;2027-01-10T13:00:00Z;winamax_fr;Alavés;2.2;2.357;-6.64;soccer_spain_la_liga
-Alavés - Real Sociedad;2027-01-10T13:00:00Z;pmu_fr;Alavés;2.2;2.357;-6.64;soccer_spain_la_liga
 Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;unibet_fr;Brighton and Hove Albion;1.74;1.865;-6.71;soccer_epl
-Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;pmu_fr;Brighton and Hove Albion;1.74;1.865;-6.71;soccer_epl
-Lille - Strasbourg;2027-01-03T16:15:00Z;unibet_fr;Lille;1.85;1.983;-6.71;soccer_france_ligue_one
 Lille - Strasbourg;2027-01-03T16:15:00Z;pmu_fr;Lille;1.85;1.983;-6.71;soccer_france_ligue_one
+Lille - Strasbourg;2027-01-03T16:15:00Z;betclic_fr;Lille;1.85;1.983;-6.71;soccer_france_ligue_one
+Lille - Strasbourg;2027-01-03T16:15:00Z;unibet_fr;Lille;1.85;1.983;-6.71;soccer_france_ligue_one
 Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;winamax_fr;Draw;3.5;3.753;-6.75;soccer_spain_la_liga
 Arsenal - Brentford;2027-01-05T19:30:00Z;unibet_fr;Arsenal;1.48;1.589;-6.88;soccer_epl
 AS Monaco - Brest;2027-01-17T16:15:00Z;pmu_fr;AS Monaco;1.56;1.675;-6.88;soccer_france_ligue_one
+Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;betclic_fr;Real Racing Club de Santander;4.15;4.461;-6.97;soccer_spain_la_liga
+Lorient - Auxerre;2027-01-02T20:00:00Z;betclic_fr;Lorient;1.63;1.752;-6.98;soccer_france_ligue_one
 Lorient - Auxerre;2027-01-02T20:00:00Z;unibet_fr;Lorient;1.63;1.752;-6.98;soccer_france_ligue_one
 Le Mans FC - Lyon;2027-01-03T14:00:00Z;winamax_fr;Le Mans FC;3.7;3.979;-7.01;soccer_france_ligue_one
+Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;betclic_fr;Athletic Bilbao;1.64;1.764;-7.01;soccer_spain_la_liga
+Sunderland - Hull City;2027-01-02T15:00:00Z;pmu_fr;Sunderland;1.92;2.065;-7.03;soccer_epl
+Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;pmu_fr;Villarreal;3.55;3.819;-7.05;soccer_spain_la_liga
 Real Betis - Alavés;2027-01-04T20:00:00Z;winamax_fr;Real Betis;1.62;1.743;-7.06;soccer_spain_la_liga
-Real Betis - Alavés;2027-01-04T20:00:00Z;pmu_fr;Real Betis;1.62;1.743;-7.06;soccer_spain_la_liga
-Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;pmu_fr;Atlanta Hawks;1.18;1.27;-7.07;basketball_nba
 AS Monaco - Nice;2027-01-02T20:00:00Z;pmu_fr;AS Monaco;1.87;2.013;-7.09;soccer_france_ligue_one
 Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;unibet_fr;Manchester City;1.6;1.723;-7.15;soccer_epl
-Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;pmu_fr;Manchester City;1.6;1.723;-7.15;soccer_epl
-Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;pmu_fr;Real Sociedad;1.56;1.68;-7.15;soccer_spain_la_liga
+Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;betclic_fr;Athletic Bilbao;1.85;1.992;-7.15;soccer_spain_la_liga
 Brest - Marseille;2027-01-02T16:00:00Z;pmu_fr;Brest;2.55;2.747;-7.16;soccer_france_ligue_one
+Brest - Marseille;2027-01-02T16:00:00Z;betclic_fr;Brest;2.55;2.747;-7.16;soccer_france_ligue_one
 Brentford - Crystal Palace;2027-01-02T15:00:00Z;unibet_fr;Brentford;1.54;1.659;-7.18;soccer_epl
+Leeds United - Everton;2027-01-01T20:00:00Z;betclic_fr;Draw;3.5;3.773;-7.23;soccer_epl
 Leeds United - Everton;2027-01-01T20:00:00Z;unibet_fr;Draw;3.5;3.773;-7.23;soccer_epl
 Crystal Palace - Chelsea;2027-01-06T19:30:00Z;unibet_fr;Chelsea;1.7;1.833;-7.25;soccer_epl
 Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;unibet_fr;Deportivo La Coruña;4.0;4.314;-7.29;soccer_spain_la_liga
-Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;pmu_fr;Cleveland Cavaliers;1.12;1.209;-7.36;basketball_nba
+Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;pmu_fr;Cleveland Cavaliers;1.12;1.209;-7.34;basketball_nba
 Villarreal - Sevilla;2027-01-03T13:00:00Z;winamax_fr;Draw;3.85;4.156;-7.37;soccer_spain_la_liga
 Chelsea - Newcastle United;2027-01-03T14:00:00Z;unibet_fr;Chelsea;1.69;1.825;-7.38;soccer_epl
 Sunderland - Liverpool;2027-01-05T20:15:00Z;winamax_fr;Liverpool;1.6;1.728;-7.42;soccer_epl
 AS Monaco - Nice;2027-01-02T20:00:00Z;pmu_fr;Nice;3.7;3.996;-7.42;soccer_france_ligue_one
+Levante - Valencia;2027-01-02T15:15:00Z;pmu_fr;Valencia;2.65;2.862;-7.42;soccer_spain_la_liga
 Brighton and Hove Albion - Bournemouth;2027-01-05T19:30:00Z;winamax_fr;Brighton and Hove Albion;1.62;1.75;-7.43;soccer_epl
+Levante - Valencia;2027-01-02T15:15:00Z;pmu_fr;Draw;3.2;3.457;-7.44;soccer_spain_la_liga
 Levante - Valencia;2027-01-02T15:15:00Z;unibet_fr;Draw;3.2;3.457;-7.44;soccer_spain_la_liga
 Rennes - RC Lens;2027-01-16T19:45:00Z;pmu_fr;Rennes;2.08;2.248;-7.46;soccer_france_ligue_one
 AS Monaco - Brest;2027-01-17T16:15:00Z;pmu_fr;Brest;5.0;5.403;-7.46;soccer_france_ligue_one
 Málaga - Elche CF;2027-01-03T17:30:00Z;unibet_fr;Elche CF;2.55;2.755;-7.46;soccer_spain_la_liga
-Málaga - Elche CF;2027-01-03T17:30:00Z;pmu_fr;Elche CF;2.55;2.755;-7.46;soccer_spain_la_liga
+Alavés - Real Sociedad;2027-01-10T13:00:00Z;betclic_fr;Alavés;2.18;2.357;-7.49;soccer_spain_la_liga
+Oklahoma City Thunder - Miami Heat;2027-01-01T01:10:00Z;betclic_fr;Oklahoma City Thunder;1.68;1.816;-7.49;basketball_nba
+Sunderland - Hull City;2027-01-02T15:00:00Z;betclic_fr;Sunderland;1.91;2.065;-7.51;soccer_epl
 Arsenal - Brentford;2027-01-05T19:30:00Z;winamax_fr;Arsenal;1.47;1.589;-7.51;soccer_epl
+Leeds United - Manchester City;2027-01-06T20:15:00Z;betclic_fr;Manchester City;2.07;2.238;-7.52;soccer_epl
+Le Mans FC - Lyon;2027-01-03T14:00:00Z;betclic_fr;Le Mans FC;3.68;3.979;-7.52;soccer_france_ligue_one
 Troyes - Rennes;2027-01-02T20:00:00Z;winamax_fr;Rennes;1.9;2.055;-7.53;soccer_france_ligue_one
 CA Osasuna - Barcelona;2027-01-10T20:00:00Z;unibet_fr;Barcelona;1.17;1.265;-7.53;soccer_spain_la_liga
-CA Osasuna - Barcelona;2027-01-10T20:00:00Z;pmu_fr;Barcelona;1.17;1.265;-7.53;soccer_spain_la_liga
 Málaga - Elche CF;2027-01-03T17:30:00Z;winamax_fr;Draw;3.5;3.786;-7.54;soccer_spain_la_liga
-Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;pmu_fr;Atlético Madrid;1.13;1.222;-7.55;soccer_spain_la_liga
 Brest - Marseille;2027-01-02T16:00:00Z;pmu_fr;Marseille;2.48;2.683;-7.57;soccer_france_ligue_one
-Espanyol - Real Betis;2027-01-10T15:15:00Z;pmu_fr;Espanyol;2.95;3.192;-7.57;soccer_spain_la_liga
-Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;pmu_fr;Athletic Bilbao;1.63;1.764;-7.58;soccer_spain_la_liga
+AS Monaco - Nice;2027-01-02T20:00:00Z;betclic_fr;AS Monaco;1.86;2.013;-7.59;soccer_france_ligue_one
 AS Monaco - Nice;2027-01-02T20:00:00Z;unibet_fr;AS Monaco;1.86;2.013;-7.59;soccer_france_ligue_one
+Bournemouth - Aston Villa;2027-01-02T17:30:00Z;betclic_fr;Aston Villa;2.8;3.031;-7.61;soccer_epl
+Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;pmu_fr;Manchester United;3.9;4.222;-7.62;soccer_epl
+Real Betis - Alavés;2027-01-04T20:00:00Z;betclic_fr;Real Betis;1.61;1.743;-7.63;soccer_spain_la_liga
 Real Betis - Alavés;2027-01-04T20:00:00Z;unibet_fr;Real Betis;1.61;1.743;-7.63;soccer_spain_la_liga
+Nice - Le Havre;2027-01-16T19:45:00Z;betclic_fr;Nice;1.43;1.55;-7.72;soccer_france_ligue_one
+Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;pmu_fr;Indiana Pacers;1.6;1.734;-7.72;basketball_nba
 Bournemouth - Aston Villa;2027-01-02T17:30:00Z;winamax_fr;Draw;3.65;3.956;-7.74;soccer_epl
 Espanyol - Real Betis;2027-01-10T15:15:00Z;unibet_fr;Draw;3.4;3.686;-7.77;soccer_spain_la_liga
+Brentford - Crystal Palace;2027-01-02T15:00:00Z;pmu_fr;Crystal Palace;5.0;5.422;-7.78;soccer_epl
+Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;pmu_fr;San Antonio Spurs;1.2;1.301;-7.79;basketball_nba
 Minnesota Timberwolves - Denver Nuggets;2026-12-31T21:10:00Z;winamax_fr;Minnesota Timberwolves;2.1;2.277;-7.79;basketball_nba
 Auxerre - Troyes;2027-01-16T19:45:00Z;winamax_fr;Troyes;2.4;2.604;-7.83;soccer_france_ligue_one
+Levante - Valencia;2027-01-02T15:15:00Z;pmu_fr;Levante;2.55;2.767;-7.85;soccer_spain_la_liga
 Brest - Marseille;2027-01-02T16:00:00Z;unibet_fr;Draw;3.5;3.799;-7.88;soccer_france_ligue_one
 Marseille - Lille;2027-01-15T19:45:00Z;winamax_fr;Marseille;2.2;2.389;-7.9;soccer_france_ligue_one
 Rennes - RC Lens;2027-01-16T19:45:00Z;pmu_fr;Draw;3.8;4.126;-7.91;soccer_france_ligue_one
+Chelsea - Newcastle United;2027-01-03T14:00:00Z;betclic_fr;Chelsea;1.68;1.825;-7.93;soccer_epl
 Le Mans FC - Lyon;2027-01-03T14:00:00Z;winamax_fr;Lyon;1.9;2.064;-7.93;soccer_france_ligue_one
 Marseille - Lille;2027-01-15T19:45:00Z;winamax_fr;Draw;3.4;3.694;-7.95;soccer_france_ligue_one
+Fulham - Tottenham Hotspur;2027-01-06T19:30:00Z;betclic_fr;Tottenham Hotspur;1.98;2.151;-7.96;soccer_epl
+Valencia - Málaga;2027-01-10T15:15:00Z;betclic_fr;Valencia;1.57;1.706;-7.98;soccer_spain_la_liga
 Sunderland - Hull City;2027-01-02T15:00:00Z;unibet_fr;Sunderland;1.9;2.065;-8.0;soccer_epl
+Ipswich Town - Coventry City;2027-01-06T19:30:00Z;betclic_fr;Ipswich Town;2.03;2.207;-8.02;soccer_epl
 Lyon - Lorient;2027-01-17T19:45:00Z;pmu_fr;Draw;3.6;3.915;-8.03;soccer_france_ligue_one
 Paris FC - Toulouse;2027-01-17T14:00:00Z;pmu_fr;Toulouse;4.5;4.894;-8.06;soccer_france_ligue_one
+Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;pmu_fr;Draw;3.45;3.753;-8.08;soccer_spain_la_liga
 Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;unibet_fr;Real Racing Club de Santander;4.1;4.461;-8.09;soccer_spain_la_liga
+Levante - Valencia;2027-01-02T15:15:00Z;betclic_fr;Valencia;2.63;2.862;-8.12;soccer_spain_la_liga
 Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;winamax_fr;Draw;3.95;4.302;-8.18;soccer_spain_la_liga
-Bournemouth - Aston Villa;2027-01-02T17:30:00Z;winamax_fr;Bournemouth;2.2;2.397;-8.2;soccer_epl
 Bournemouth - Aston Villa;2027-01-02T17:30:00Z;unibet_fr;Bournemouth;2.2;2.397;-8.2;soccer_epl
-Bournemouth - Aston Villa;2027-01-02T17:30:00Z;pmu_fr;Bournemouth;2.2;2.397;-8.2;soccer_epl
+Bournemouth - Aston Villa;2027-01-02T17:30:00Z;winamax_fr;Bournemouth;2.2;2.397;-8.2;soccer_epl
 Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;winamax_fr;Rayo Vallecano;2.85;3.105;-8.22;soccer_spain_la_liga
+Elche CF - Getafe;2027-01-08T20:00:00Z;pmu_fr;Elche CF;2.28;2.484;-8.23;soccer_spain_la_liga
 Nottingham Forest - Fulham;2027-01-02T15:00:00Z;winamax_fr;Draw;3.5;3.814;-8.24;soccer_epl
+Leeds United - Everton;2027-01-01T20:00:00Z;pmu_fr;Leeds United;1.72;1.876;-8.33;soccer_epl
 Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;winamax_fr;Draw;3.35;3.655;-8.35;soccer_spain_la_liga
 Nice - Le Havre;2027-01-16T19:45:00Z;unibet_fr;Nice;1.42;1.55;-8.36;soccer_france_ligue_one
+Alavés - Real Sociedad;2027-01-10T13:00:00Z;pmu_fr;Real Sociedad;2.88;3.143;-8.38;soccer_spain_la_liga
 Lille - Strasbourg;2027-01-03T16:15:00Z;pmu_fr;Draw;3.5;3.82;-8.39;soccer_france_ligue_one
 Leeds United - Manchester City;2027-01-06T20:15:00Z;unibet_fr;Manchester City;2.05;2.238;-8.41;soccer_epl
-Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;pmu_fr;Deportivo La Coruña;3.95;4.314;-8.45;soccer_spain_la_liga
+Troyes - Rennes;2027-01-02T20:00:00Z;betclic_fr;Rennes;1.88;2.055;-8.5;soccer_france_ligue_one
 Troyes - Rennes;2027-01-02T20:00:00Z;unibet_fr;Rennes;1.88;2.055;-8.5;soccer_france_ligue_one
-Leeds United - Everton;2027-01-01T20:00:00Z;pmu_fr;Draw;3.45;3.773;-8.55;soccer_epl
+Paris FC - Toulouse;2027-01-17T14:00:00Z;betclic_fr;Paris FC;1.58;1.728;-8.56;soccer_france_ligue_one
 RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;winamax_fr;Draw;4.5;4.922;-8.57;soccer_france_ligue_one
-Valencia - Málaga;2027-01-10T15:15:00Z;pmu_fr;Valencia;1.56;1.706;-8.57;soccer_spain_la_liga
-Oklahoma City Thunder - Miami Heat;2027-01-01T01:10:00Z;unibet_fr;Oklahoma City Thunder;1.66;1.816;-8.59;basketball_nba
 Oklahoma City Thunder - Miami Heat;2027-01-01T01:10:00Z;pmu_fr;Oklahoma City Thunder;1.66;1.816;-8.59;basketball_nba
+Oklahoma City Thunder - Miami Heat;2027-01-01T01:10:00Z;unibet_fr;Oklahoma City Thunder;1.66;1.816;-8.59;basketball_nba
+Elche CF - Getafe;2027-01-08T20:00:00Z;pmu_fr;Getafe;3.1;3.392;-8.61;soccer_spain_la_liga
+Everton - Aston Villa;2027-01-05T19:30:00Z;betclic_fr;Everton;2.72;2.977;-8.63;soccer_epl
+AS Monaco - Brest;2027-01-17T16:15:00Z;betclic_fr;AS Monaco;1.53;1.675;-8.67;soccer_france_ligue_one
+Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;pmu_fr;Celta Vigo;1.82;1.993;-8.67;soccer_spain_la_liga
+Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;betclic_fr;Celta Vigo;1.82;1.993;-8.67;soccer_spain_la_liga
+Ipswich Town - Coventry City;2027-01-06T19:30:00Z;betclic_fr;Draw;3.47;3.801;-8.71;soccer_epl
 Lille - Strasbourg;2027-01-03T16:15:00Z;pmu_fr;Strasbourg;3.9;4.274;-8.75;soccer_france_ligue_one
 Troyes - Rennes;2027-01-02T20:00:00Z;pmu_fr;Troyes;3.4;3.727;-8.77;soccer_france_ligue_one
+Troyes - Rennes;2027-01-02T20:00:00Z;betclic_fr;Troyes;3.4;3.727;-8.77;soccer_france_ligue_one
+Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;betclic_fr;Rayo Vallecano;2.83;3.105;-8.87;soccer_spain_la_liga
 Le Mans FC - Lyon;2027-01-03T14:00:00Z;pmu_fr;Draw;3.45;3.786;-8.88;soccer_france_ligue_one
-Le Mans FC - Lyon;2027-01-03T14:00:00Z;unibet_fr;Lyon;1.88;2.064;-8.9;soccer_france_ligue_one
 Le Mans FC - Lyon;2027-01-03T14:00:00Z;pmu_fr;Lyon;1.88;2.064;-8.9;soccer_france_ligue_one
+Le Mans FC - Lyon;2027-01-03T14:00:00Z;betclic_fr;Lyon;1.88;2.064;-8.9;soccer_france_ligue_one
+Le Mans FC - Lyon;2027-01-03T14:00:00Z;unibet_fr;Lyon;1.88;2.064;-8.9;soccer_france_ligue_one
+Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;betclic_fr;Deportivo La Coruña;3.93;4.314;-8.91;soccer_spain_la_liga
 AS Monaco - Nice;2027-01-02T20:00:00Z;pmu_fr;Draw;3.6;3.953;-8.94;soccer_france_ligue_one
-Sunderland - Hull City;2027-01-02T15:00:00Z;pmu_fr;Sunderland;1.88;2.065;-8.96;soccer_epl
+AS Monaco - Nice;2027-01-02T20:00:00Z;betclic_fr;Draw;3.6;3.953;-8.94;soccer_france_ligue_one
 Brest - Marseille;2027-01-02T16:00:00Z;winamax_fr;Brest;2.5;2.747;-8.98;soccer_france_ligue_one
-Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;winamax_fr;Deportivo La Coruña;2.25;2.473;-9.01;soccer_spain_la_liga
+Real Betis - Alavés;2027-01-04T20:00:00Z;pmu_fr;Alavés;4.5;4.944;-8.99;soccer_spain_la_liga
+Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;unibet_fr;Orlando Magic;2.15;2.363;-9.0;basketball_nba
+Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;winamax_fr;Orlando Magic;2.15;2.363;-9.0;basketball_nba
 Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;unibet_fr;Deportivo La Coruña;2.25;2.473;-9.01;soccer_spain_la_liga
+Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;winamax_fr;Deportivo La Coruña;2.25;2.473;-9.01;soccer_spain_la_liga
+Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;betclic_fr;Strasbourg;1.61;1.77;-9.06;soccer_france_ligue_one
+Everton - Aston Villa;2027-01-05T19:30:00Z;betclic_fr;Aston Villa;2.28;2.507;-9.07;soccer_epl
+Leeds United - Manchester City;2027-01-06T20:15:00Z;betclic_fr;Leeds United;3.05;3.355;-9.08;soccer_epl
 Sevilla - Celta Vigo;2027-01-11T20:00:00Z;winamax_fr;Draw;3.45;3.795;-9.08;soccer_spain_la_liga
+Leeds United - Everton;2027-01-01T20:00:00Z;pmu_fr;Everton;4.5;4.95;-9.1;soccer_epl
 Leeds United - Everton;2027-01-01T20:00:00Z;unibet_fr;Everton;4.5;4.95;-9.1;soccer_epl
 Rennes - RC Lens;2027-01-16T19:45:00Z;winamax_fr;Draw;3.75;4.126;-9.12;soccer_france_ligue_one
-Espanyol - Real Betis;2027-01-10T15:15:00Z;pmu_fr;Draw;3.35;3.686;-9.13;soccer_spain_la_liga
 Paris FC - Toulouse;2027-01-17T14:00:00Z;unibet_fr;Paris FC;1.57;1.728;-9.14;soccer_france_ligue_one
-Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;pmu_fr;Athletic Bilbao;1.81;1.992;-9.16;soccer_spain_la_liga
-Levante - Valencia;2027-01-02T15:15:00Z;winamax_fr;Valencia;2.6;2.862;-9.17;soccer_spain_la_liga
 Levante - Valencia;2027-01-02T15:15:00Z;unibet_fr;Valencia;2.6;2.862;-9.17;soccer_spain_la_liga
+Levante - Valencia;2027-01-02T15:15:00Z;winamax_fr;Valencia;2.6;2.862;-9.17;soccer_spain_la_liga
 Brest - Marseille;2027-01-02T16:00:00Z;pmu_fr;Draw;3.45;3.799;-9.19;soccer_france_ligue_one
 Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;winamax_fr;Draw;4.0;4.405;-9.2;soccer_epl
+Elche CF - Getafe;2027-01-08T20:00:00Z;betclic_fr;Draw;3.0;3.304;-9.2;soccer_spain_la_liga
 Elche CF - Getafe;2027-01-08T20:00:00Z;unibet_fr;Draw;3.0;3.304;-9.2;soccer_spain_la_liga
+Sunderland - Hull City;2027-01-02T15:00:00Z;pmu_fr;Hull City;3.9;4.297;-9.23;soccer_epl
 Oklahoma City Thunder - Miami Heat;2027-01-01T01:10:00Z;pmu_fr;Miami Heat;2.02;2.225;-9.23;basketball_nba
 Bournemouth - Aston Villa;2027-01-02T17:30:00Z;unibet_fr;Aston Villa;2.75;3.031;-9.26;soccer_epl
-Bournemouth - Aston Villa;2027-01-02T17:30:00Z;pmu_fr;Aston Villa;2.75;3.031;-9.26;soccer_epl
 AS Monaco - Brest;2027-01-17T16:15:00Z;unibet_fr;AS Monaco;1.52;1.675;-9.27;soccer_france_ligue_one
 Málaga - Elche CF;2027-01-03T17:30:00Z;winamax_fr;Elche CF;2.5;2.755;-9.27;soccer_spain_la_liga
 Everton - Aston Villa;2027-01-05T19:30:00Z;unibet_fr;Everton;2.7;2.977;-9.3;soccer_epl
 Lyon - Lorient;2027-01-17T19:45:00Z;winamax_fr;Draw;3.55;3.915;-9.31;soccer_france_ligue_one
+Lyon - Lorient;2027-01-17T19:45:00Z;betclic_fr;Lyon;1.71;1.886;-9.32;soccer_france_ligue_one
 Fulham - Tottenham Hotspur;2027-01-06T19:30:00Z;unibet_fr;Tottenham Hotspur;1.95;2.151;-9.36;soccer_epl
 Ipswich Town - Coventry City;2027-01-06T19:30:00Z;unibet_fr;Ipswich Town;2.0;2.207;-9.38;soccer_epl
+Málaga - Elche CF;2027-01-03T17:30:00Z;pmu_fr;Málaga;2.43;2.681;-9.38;soccer_spain_la_liga
 Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;unibet_fr;Draw;3.4;3.753;-9.41;soccer_spain_la_liga
+Sunderland - Hull City;2027-01-02T15:00:00Z;betclic_fr;Draw;3.2;3.533;-9.43;soccer_epl
 Sunderland - Hull City;2027-01-02T15:00:00Z;unibet_fr;Draw;3.2;3.533;-9.43;soccer_epl
-Sunderland - Hull City;2027-01-02T15:00:00Z;pmu_fr;Draw;3.2;3.533;-9.43;soccer_epl
 Brighton and Hove Albion - Bournemouth;2027-01-05T19:30:00Z;unibet_fr;Bournemouth;4.3;4.748;-9.44;soccer_epl
+Brighton and Hove Albion - Bournemouth;2027-01-05T19:30:00Z;betclic_fr;Bournemouth;4.3;4.748;-9.44;soccer_epl
 Elche CF - Getafe;2027-01-08T20:00:00Z;winamax_fr;Elche CF;2.25;2.484;-9.44;soccer_spain_la_liga
+Bournemouth - Aston Villa;2027-01-02T17:30:00Z;betclic_fr;Bournemouth;2.17;2.397;-9.46;soccer_epl
 Le Mans FC - Lyon;2027-01-03T14:00:00Z;unibet_fr;Le Mans FC;3.6;3.979;-9.53;soccer_france_ligue_one
+Chelsea - Newcastle United;2027-01-03T14:00:00Z;pmu_fr;Newcastle United;4.0;4.425;-9.61;soccer_epl
 Chelsea - Newcastle United;2027-01-03T14:00:00Z;winamax_fr;Draw;4.0;4.425;-9.61;soccer_epl
 Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;winamax_fr;Draw;3.8;4.204;-9.61;soccer_france_ligue_one
 Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;unibet_fr;Strasbourg;1.6;1.77;-9.62;soccer_france_ligue_one
+Fulham - Tottenham Hotspur;2027-01-06T19:30:00Z;betclic_fr;Fulham;3.27;3.619;-9.65;soccer_epl
 Levante - Valencia;2027-01-02T15:15:00Z;winamax_fr;Levante;2.5;2.767;-9.65;soccer_spain_la_liga
+Espanyol - Real Betis;2027-01-10T15:15:00Z;betclic_fr;Draw;3.33;3.686;-9.67;soccer_spain_la_liga
 Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;unibet_fr;Celta Vigo;1.8;1.993;-9.68;soccer_spain_la_liga
 Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;unibet_fr;Draw;3.3;3.655;-9.71;soccer_spain_la_liga
+Brest - Marseille;2027-01-02T16:00:00Z;betclic_fr;Draw;3.43;3.799;-9.72;soccer_france_ligue_one
 Everton - Aston Villa;2027-01-05T19:30:00Z;unibet_fr;Draw;3.4;3.77;-9.81;soccer_epl
-Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;pmu_fr;Deportivo La Coruña;2.23;2.473;-9.82;soccer_spain_la_liga
-Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;pmu_fr;Rayo Vallecano;2.8;3.105;-9.83;soccer_spain_la_liga
+Everton - Aston Villa;2027-01-05T19:30:00Z;betclic_fr;Draw;3.4;3.77;-9.81;soccer_epl
 Lyon - Lorient;2027-01-17T19:45:00Z;unibet_fr;Lyon;1.7;1.886;-9.85;soccer_france_ligue_one
 Alavés - Real Sociedad;2027-01-10T13:00:00Z;winamax_fr;Draw;3.5;3.883;-9.87;soccer_spain_la_liga
+Rennes - RC Lens;2027-01-16T19:45:00Z;betclic_fr;RC Lens;2.88;3.197;-9.93;soccer_france_ligue_one
 Minnesota Timberwolves - Denver Nuggets;2026-12-31T21:10:00Z;unibet_fr;Minnesota Timberwolves;2.05;2.277;-9.99;basketball_nba
+Real Betis - Alavés;2027-01-04T20:00:00Z;betclic_fr;Alavés;4.45;4.944;-10.0;soccer_spain_la_liga
 Lyon - Lorient;2027-01-17T19:45:00Z;pmu_fr;Lorient;4.2;4.668;-10.02;soccer_france_ligue_one
+Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;betclic_fr;Milwaukee Bucks;4.35;4.836;-10.04;basketball_nba
+Nottingham Forest - Fulham;2027-01-02T15:00:00Z;pmu_fr;Fulham;4.1;4.559;-10.06;soccer_epl
+Chelsea - Newcastle United;2027-01-03T14:00:00Z;betclic_fr;Newcastle United;3.98;4.425;-10.06;soccer_epl
 Elche CF - Getafe;2027-01-08T20:00:00Z;winamax_fr;Getafe;3.05;3.392;-10.08;soccer_spain_la_liga
 Oklahoma City Thunder - Miami Heat;2027-01-01T01:10:00Z;unibet_fr;Miami Heat;2.0;2.225;-10.13;basketball_nba
+Fulham - Tottenham Hotspur;2027-01-06T19:30:00Z;betclic_fr;Draw;3.47;3.863;-10.17;soccer_epl
 Nice - Le Havre;2027-01-16T19:45:00Z;winamax_fr;Draw;4.4;4.899;-10.18;soccer_france_ligue_one
+Málaga - Elche CF;2027-01-03T17:30:00Z;betclic_fr;Draw;3.4;3.786;-10.19;soccer_spain_la_liga
 Málaga - Elche CF;2027-01-03T17:30:00Z;unibet_fr;Draw;3.4;3.786;-10.19;soccer_spain_la_liga
+Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;betclic_fr;Draw;3.37;3.753;-10.21;soccer_spain_la_liga
 Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;winamax_fr;Draw;3.8;4.233;-10.22;soccer_spain_la_liga
 Lorient - Auxerre;2027-01-02T20:00:00Z;pmu_fr;Draw;3.6;4.01;-10.23;soccer_france_ligue_one
 Auxerre - Troyes;2027-01-16T19:45:00Z;winamax_fr;Draw;3.45;3.844;-10.24;soccer_france_ligue_one
 Everton - Aston Villa;2027-01-05T19:30:00Z;unibet_fr;Aston Villa;2.25;2.507;-10.27;soccer_epl
-Levante - Valencia;2027-01-02T15:15:00Z;pmu_fr;Draw;3.1;3.457;-10.33;soccer_spain_la_liga
-Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;pmu_fr;Real Racing Club de Santander;4.0;4.461;-10.34;soccer_spain_la_liga
+Auxerre - Troyes;2027-01-16T19:45:00Z;betclic_fr;Auxerre;2.52;2.811;-10.34;soccer_france_ligue_one
 Sevilla - Celta Vigo;2027-01-11T20:00:00Z;unibet_fr;Sevilla;1.73;1.93;-10.35;soccer_spain_la_liga
-Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;pmu_fr;Tottenham Hotspur;4.4;4.912;-10.43;soccer_epl
-Leeds United - Everton;2027-01-01T20:00:00Z;pmu_fr;Leeds United;1.68;1.876;-10.47;soccer_epl
-Málaga - Elche CF;2027-01-03T17:30:00Z;winamax_fr;Málaga;2.4;2.681;-10.5;soccer_spain_la_liga
+Lille - Strasbourg;2027-01-03T16:15:00Z;betclic_fr;Draw;3.42;3.82;-10.48;soccer_france_ligue_one
+Málaga - Elche CF;2027-01-03T17:30:00Z;betclic_fr;Málaga;2.4;2.681;-10.5;soccer_spain_la_liga
 Málaga - Elche CF;2027-01-03T17:30:00Z;unibet_fr;Málaga;2.4;2.681;-10.5;soccer_spain_la_liga
+Málaga - Elche CF;2027-01-03T17:30:00Z;winamax_fr;Málaga;2.4;2.681;-10.5;soccer_spain_la_liga
 Crystal Palace - Chelsea;2027-01-06T19:30:00Z;winamax_fr;Chelsea;1.64;1.833;-10.53;soccer_epl
 Ipswich Town - Coventry City;2027-01-06T19:30:00Z;unibet_fr;Draw;3.4;3.801;-10.55;soccer_epl
-Brest - Marseille;2027-01-02T16:00:00Z;winamax_fr;Marseille;2.4;2.683;-10.55;soccer_france_ligue_one
+Brest - Marseille;2027-01-02T16:00:00Z;betclic_fr;Marseille;2.4;2.683;-10.55;soccer_france_ligue_one
 Brest - Marseille;2027-01-02T16:00:00Z;unibet_fr;Marseille;2.4;2.683;-10.55;soccer_france_ligue_one
+Brest - Marseille;2027-01-02T16:00:00Z;winamax_fr;Marseille;2.4;2.683;-10.55;soccer_france_ligue_one
 Leeds United - Manchester City;2027-01-06T20:15:00Z;unibet_fr;Leeds United;3.0;3.355;-10.57;soccer_epl
 Troyes - Rennes;2027-01-02T20:00:00Z;pmu_fr;Draw;3.65;4.082;-10.58;soccer_france_ligue_one
+Troyes - Rennes;2027-01-02T20:00:00Z;betclic_fr;Draw;3.65;4.082;-10.58;soccer_france_ligue_one
 Brentford - Crystal Palace;2027-01-02T15:00:00Z;winamax_fr;Draw;4.2;4.698;-10.6;soccer_epl
-AS Monaco - Brest;2027-01-17T16:15:00Z;winamax_fr;Draw;4.1;4.587;-10.61;soccer_france_ligue_one
 AS Monaco - Brest;2027-01-17T16:15:00Z;pmu_fr;Draw;4.1;4.587;-10.61;soccer_france_ligue_one
+AS Monaco - Brest;2027-01-17T16:15:00Z;winamax_fr;Draw;4.1;4.587;-10.61;soccer_france_ligue_one
 Marseille - Lille;2027-01-15T19:45:00Z;pmu_fr;Draw;3.3;3.694;-10.66;soccer_france_ligue_one
+Elche CF - Getafe;2027-01-08T20:00:00Z;betclic_fr;Getafe;3.03;3.392;-10.67;soccer_spain_la_liga
+Espanyol - Real Betis;2027-01-10T15:15:00Z;betclic_fr;Real Betis;2.15;2.407;-10.68;soccer_spain_la_liga
 Espanyol - Real Betis;2027-01-10T15:15:00Z;winamax_fr;Real Betis;2.15;2.407;-10.68;soccer_spain_la_liga
-Elche CF - Getafe;2027-01-08T20:00:00Z;pmu_fr;Draw;2.95;3.304;-10.71;soccer_spain_la_liga
+Le Mans FC - Lyon;2027-01-03T14:00:00Z;betclic_fr;Draw;3.38;3.786;-10.73;soccer_france_ligue_one
+Crystal Palace - Chelsea;2027-01-06T19:30:00Z;betclic_fr;Draw;3.75;4.202;-10.76;soccer_epl
 Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;winamax_fr;Deportivo La Coruña;3.85;4.314;-10.76;soccer_spain_la_liga
-Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;winamax_fr;Milwaukee Bucks;4.2;4.706;-10.76;basketball_nba
-Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;winamax_fr;Orlando Magic;2.15;2.41;-10.79;basketball_nba
-Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;unibet_fr;Orlando Magic;2.15;2.41;-10.79;basketball_nba
+Bournemouth - Aston Villa;2027-01-02T17:30:00Z;betclic_fr;Draw;3.53;3.956;-10.77;soccer_epl
 Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;pmu_fr;Draw;3.75;4.204;-10.8;soccer_france_ligue_one
+Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;betclic_fr;Charlotte Hornets;3.85;4.319;-10.85;basketball_nba
+Nottingham Forest - Fulham;2027-01-02T15:00:00Z;pmu_fr;Draw;3.4;3.814;-10.87;soccer_epl
 Bournemouth - Aston Villa;2027-01-02T17:30:00Z;winamax_fr;Aston Villa;2.7;3.031;-10.91;soccer_epl
-Levante - Valencia;2027-01-02T15:15:00Z;pmu_fr;Valencia;2.55;2.862;-10.91;soccer_spain_la_liga
-Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;pmu_fr;Villarreal;3.4;3.819;-10.97;soccer_spain_la_liga
+Villarreal - Sevilla;2027-01-03T13:00:00Z;betclic_fr;Draw;3.7;4.156;-10.98;soccer_spain_la_liga
 Villarreal - Sevilla;2027-01-03T13:00:00Z;unibet_fr;Draw;3.7;4.156;-10.98;soccer_spain_la_liga
 Lille - Strasbourg;2027-01-03T16:15:00Z;unibet_fr;Draw;3.4;3.82;-11.01;soccer_france_ligue_one
-Real Betis - Alavés;2027-01-04T20:00:00Z;winamax_fr;Alavés;4.4;4.944;-11.01;soccer_spain_la_liga
 Real Betis - Alavés;2027-01-04T20:00:00Z;unibet_fr;Alavés;4.4;4.944;-11.01;soccer_spain_la_liga
+Real Betis - Alavés;2027-01-04T20:00:00Z;winamax_fr;Alavés;4.4;4.944;-11.01;soccer_spain_la_liga
 Rennes - RC Lens;2027-01-16T19:45:00Z;winamax_fr;Rennes;2.0;2.248;-11.02;soccer_france_ligue_one
-Auxerre - Troyes;2027-01-16T19:45:00Z;winamax_fr;Auxerre;2.5;2.811;-11.06;soccer_france_ligue_one
+Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;betclic_fr;Deportivo La Coruña;2.2;2.473;-11.04;soccer_spain_la_liga
 Auxerre - Troyes;2027-01-16T19:45:00Z;pmu_fr;Auxerre;2.5;2.811;-11.06;soccer_france_ligue_one
+Auxerre - Troyes;2027-01-16T19:45:00Z;winamax_fr;Auxerre;2.5;2.811;-11.06;soccer_france_ligue_one
 Paris FC - Le Havre;2027-01-03T16:15:00Z;winamax_fr;Draw;5.4;6.072;-11.07;soccer_france_ligue_one
-Leeds United - Everton;2027-01-01T20:00:00Z;pmu_fr;Everton;4.4;4.95;-11.12;soccer_epl
+Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;pmu_fr;Draw;3.25;3.655;-11.08;soccer_spain_la_liga
+Leeds United - Everton;2027-01-01T20:00:00Z;betclic_fr;Everton;4.4;4.95;-11.12;soccer_epl
+Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;pmu_fr;Orlando Magic;2.1;2.363;-11.12;basketball_nba
+Valencia - Málaga;2027-01-10T15:15:00Z;pmu_fr;Draw;3.7;4.164;-11.15;soccer_spain_la_liga
 AS Monaco - Nice;2027-01-02T20:00:00Z;winamax_fr;Nice;3.55;3.996;-11.17;soccer_france_ligue_one
-Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;pmu_fr;Manchester United;3.75;4.222;-11.18;soccer_epl
 Ipswich Town - Coventry City;2027-01-06T19:30:00Z;winamax_fr;Ipswich Town;1.96;2.207;-11.19;soccer_epl
+Leeds United - Manchester City;2027-01-06T20:15:00Z;betclic_fr;Draw;3.48;3.92;-11.21;soccer_epl
+Espanyol - Real Betis;2027-01-10T15:15:00Z;betclic_fr;Espanyol;2.83;3.192;-11.33;soccer_spain_la_liga
 Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;winamax_fr;Draw;4.1;4.627;-11.39;soccer_epl
-Troyes - Rennes;2027-01-02T20:00:00Z;winamax_fr;Troyes;3.3;3.727;-11.45;soccer_france_ligue_one
+Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;betclic_fr;Tottenham Hotspur;4.35;4.912;-11.44;soccer_epl
+Ipswich Town - Coventry City;2027-01-06T19:30:00Z;betclic_fr;Coventry City;3.12;3.524;-11.45;soccer_epl
 Troyes - Rennes;2027-01-02T20:00:00Z;unibet_fr;Troyes;3.3;3.727;-11.45;soccer_france_ligue_one
+Troyes - Rennes;2027-01-02T20:00:00Z;winamax_fr;Troyes;3.3;3.727;-11.45;soccer_france_ligue_one
+RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;betclic_fr;RC Lens;4.65;5.251;-11.45;soccer_france_ligue_one
 Levante - Valencia;2027-01-02T15:15:00Z;unibet_fr;Levante;2.45;2.767;-11.46;soccer_spain_la_liga
-Brentford - Crystal Palace;2027-01-02T15:00:00Z;pmu_fr;Crystal Palace;4.8;5.422;-11.47;soccer_epl
 AS Monaco - Nice;2027-01-02T20:00:00Z;unibet_fr;Draw;3.5;3.953;-11.47;soccer_france_ligue_one
+Marseille - Lille;2027-01-15T19:45:00Z;betclic_fr;Lille;2.85;3.219;-11.47;soccer_france_ligue_one
 Marseille - Lille;2027-01-15T19:45:00Z;winamax_fr;Lille;2.85;3.219;-11.47;soccer_france_ligue_one
+Lorient - Auxerre;2027-01-02T20:00:00Z;betclic_fr;Draw;3.55;4.01;-11.48;soccer_france_ligue_one
+Málaga - Elche CF;2027-01-03T17:30:00Z;pmu_fr;Draw;3.35;3.786;-11.51;soccer_spain_la_liga
+Bournemouth - Aston Villa;2027-01-02T17:30:00Z;pmu_fr;Draw;3.5;3.956;-11.53;soccer_epl
 Leeds United - Manchester City;2027-01-06T20:15:00Z;winamax_fr;Manchester City;1.98;2.238;-11.54;soccer_epl
 Auxerre - Troyes;2027-01-16T19:45:00Z;pmu_fr;Draw;3.4;3.844;-11.54;soccer_france_ligue_one
 Elche CF - Getafe;2027-01-08T20:00:00Z;unibet_fr;Getafe;3.0;3.392;-11.55;soccer_spain_la_liga
-Elche CF - Getafe;2027-01-08T20:00:00Z;pmu_fr;Getafe;3.0;3.392;-11.55;soccer_spain_la_liga
 Sunderland - Hull City;2027-01-02T15:00:00Z;winamax_fr;Hull City;3.8;4.297;-11.56;soccer_epl
 Fulham - Tottenham Hotspur;2027-01-06T19:30:00Z;unibet_fr;Fulham;3.2;3.619;-11.58;soccer_epl
+Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;betclic_fr;Draw;3.8;4.302;-11.66;soccer_spain_la_liga
 Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;unibet_fr;Athletic Bilbao;1.76;1.992;-11.66;soccer_spain_la_liga
 Fulham - Tottenham Hotspur;2027-01-06T19:30:00Z;winamax_fr;Tottenham Hotspur;1.9;2.151;-11.68;soccer_epl
+Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;betclic_fr;Draw;4.05;4.587;-11.71;soccer_spain_la_liga
 Troyes - Rennes;2027-01-02T20:00:00Z;unibet_fr;Draw;3.6;4.082;-11.8;soccer_france_ligue_one
+Chelsea - Newcastle United;2027-01-03T14:00:00Z;betclic_fr;Draw;3.9;4.425;-11.87;soccer_epl
 Chelsea - Newcastle United;2027-01-03T14:00:00Z;unibet_fr;Newcastle United;3.9;4.425;-11.87;soccer_epl
+Espanyol - Real Betis;2027-01-10T15:15:00Z;pmu_fr;Real Betis;2.12;2.407;-11.93;soccer_spain_la_liga
 Crystal Palace - Chelsea;2027-01-06T19:30:00Z;unibet_fr;Draw;3.7;4.202;-11.95;soccer_epl
+Real Betis - Alavés;2027-01-04T20:00:00Z;betclic_fr;Draw;3.93;4.464;-11.96;soccer_spain_la_liga
 Fulham - Tottenham Hotspur;2027-01-06T19:30:00Z;unibet_fr;Draw;3.4;3.863;-11.99;soccer_epl
+Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;pmu_fr;Charlotte Hornets;3.8;4.319;-12.01;basketball_nba
+Sunderland - Hull City;2027-01-02T15:00:00Z;betclic_fr;Hull City;3.78;4.297;-12.02;soccer_epl
 Ipswich Town - Coventry City;2027-01-06T19:30:00Z;unibet_fr;Coventry City;3.1;3.524;-12.02;soccer_epl
+Marseille - Lille;2027-01-15T19:45:00Z;betclic_fr;Marseille;2.1;2.389;-12.08;soccer_france_ligue_one
 Marseille - Lille;2027-01-15T19:45:00Z;unibet_fr;Marseille;2.1;2.389;-12.08;soccer_france_ligue_one
-Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;pmu_fr;Draw;3.3;3.753;-12.08;soccer_spain_la_liga
+Toulouse - Angers;2027-01-02T20:00:00Z;betclic_fr;Draw;4.4;5.005;-12.09;soccer_france_ligue_one
 Valencia - Málaga;2027-01-10T15:15:00Z;unibet_fr;Valencia;1.5;1.706;-12.09;soccer_spain_la_liga
-Levante - Valencia;2027-01-02T15:15:00Z;pmu_fr;Levante;2.43;2.767;-12.18;soccer_spain_la_liga
-Celta Vigo - Deportivo La Coruña;2027-01-03T20:00:00Z;pmu_fr;Celta Vigo;1.75;1.993;-12.19;soccer_spain_la_liga
+Nottingham Forest - Fulham;2027-01-02T15:00:00Z;betclic_fr;Draw;3.35;3.814;-12.18;soccer_epl
+Levante - Valencia;2027-01-02T15:15:00Z;betclic_fr;Levante;2.43;2.767;-12.18;soccer_spain_la_liga
+Villarreal - Sevilla;2027-01-03T13:00:00Z;pmu_fr;Draw;3.65;4.156;-12.18;soccer_spain_la_liga
+Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;pmu_fr;CA Osasuna;4.7;5.354;-12.21;soccer_spain_la_liga
 Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;unibet_fr;CA Osasuna;4.7;5.354;-12.21;soccer_spain_la_liga
 Nice - Le Havre;2027-01-16T19:45:00Z;pmu_fr;Draw;4.3;4.899;-12.23;soccer_france_ligue_one
-Elche CF - Getafe;2027-01-08T20:00:00Z;pmu_fr;Elche CF;2.18;2.484;-12.25;soccer_spain_la_liga
+Elche CF - Getafe;2027-01-08T20:00:00Z;betclic_fr;Elche CF;2.18;2.484;-12.25;soccer_spain_la_liga
 Everton - Aston Villa;2027-01-05T19:30:00Z;winamax_fr;Aston Villa;2.2;2.507;-12.26;soccer_epl
+Lille - Strasbourg;2027-01-03T16:15:00Z;betclic_fr;Strasbourg;3.75;4.274;-12.26;soccer_france_ligue_one
 Lille - Strasbourg;2027-01-03T16:15:00Z;winamax_fr;Strasbourg;3.75;4.274;-12.26;soccer_france_ligue_one
 Espanyol - Real Betis;2027-01-10T15:15:00Z;winamax_fr;Espanyol;2.8;3.192;-12.27;soccer_spain_la_liga
 Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;winamax_fr;Draw;4.2;4.788;-12.28;soccer_spain_la_liga
+Valencia - Málaga;2027-01-10T15:15:00Z;betclic_fr;Draw;3.65;4.164;-12.35;soccer_spain_la_liga
 Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;unibet_fr;Manchester United;3.7;4.222;-12.36;soccer_epl
-RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;unibet_fr;RC Lens;4.6;5.251;-12.4;soccer_france_ligue_one
+Brentford - Crystal Palace;2027-01-02T15:00:00Z;betclic_fr;Crystal Palace;4.75;5.422;-12.39;soccer_epl
 RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;pmu_fr;RC Lens;4.6;5.251;-12.4;soccer_france_ligue_one
+RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;unibet_fr;RC Lens;4.6;5.251;-12.4;soccer_france_ligue_one
+AS Monaco - Nice;2027-01-02T20:00:00Z;betclic_fr;Nice;3.5;3.996;-12.42;soccer_france_ligue_one
 AS Monaco - Nice;2027-01-02T20:00:00Z;unibet_fr;Nice;3.5;3.996;-12.42;soccer_france_ligue_one
-Rennes - RC Lens;2027-01-16T19:45:00Z;winamax_fr;RC Lens;2.8;3.197;-12.43;soccer_france_ligue_one
+Auxerre - Troyes;2027-01-16T19:45:00Z;betclic_fr;Troyes;2.28;2.604;-12.43;soccer_france_ligue_one
 Rennes - RC Lens;2027-01-16T19:45:00Z;unibet_fr;RC Lens;2.8;3.197;-12.43;soccer_france_ligue_one
+Rennes - RC Lens;2027-01-16T19:45:00Z;winamax_fr;RC Lens;2.8;3.197;-12.43;soccer_france_ligue_one
 Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;unibet_fr;Tottenham Hotspur;4.3;4.912;-12.46;soccer_epl
 Everton - Aston Villa;2027-01-05T19:30:00Z;winamax_fr;Draw;3.3;3.77;-12.46;soccer_epl
-Alavés - Real Sociedad;2027-01-10T13:00:00Z;pmu_fr;Real Sociedad;2.75;3.143;-12.51;soccer_spain_la_liga
+Alavés - Real Sociedad;2027-01-10T13:00:00Z;betclic_fr;Real Sociedad;2.75;3.143;-12.51;soccer_spain_la_liga
+Villarreal - Sevilla;2027-01-03T13:00:00Z;pmu_fr;Sevilla;3.55;4.059;-12.55;soccer_spain_la_liga
+Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;pmu_fr;Draw;3.7;4.233;-12.59;soccer_spain_la_liga
+Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;betclic_fr;Draw;3.85;4.405;-12.6;soccer_epl
 Real Betis - Alavés;2027-01-04T20:00:00Z;unibet_fr;Draw;3.9;4.464;-12.63;soccer_spain_la_liga
-Sunderland - Hull City;2027-01-02T15:00:00Z;pmu_fr;Hull City;3.75;4.297;-12.72;soccer_epl
+Sevilla - Celta Vigo;2027-01-11T20:00:00Z;pmu_fr;Celta Vigo;4.0;4.582;-12.7;soccer_spain_la_liga
+Brentford - Crystal Palace;2027-01-02T15:00:00Z;betclic_fr;Draw;4.1;4.698;-12.73;soccer_epl
 Brentford - Crystal Palace;2027-01-02T15:00:00Z;unibet_fr;Draw;4.1;4.698;-12.73;soccer_epl
 Lorient - Auxerre;2027-01-02T20:00:00Z;unibet_fr;Draw;3.5;4.01;-12.73;soccer_france_ligue_one
+Rennes - RC Lens;2027-01-16T19:45:00Z;betclic_fr;Rennes;1.96;2.248;-12.8;soccer_france_ligue_one
 Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;unibet_fr;Draw;4.0;4.587;-12.8;soccer_spain_la_liga
+Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;betclic_fr;Manchester United;3.68;4.222;-12.83;soccer_epl
 Auxerre - Troyes;2027-01-16T19:45:00Z;unibet_fr;Auxerre;2.45;2.811;-12.83;soccer_france_ligue_one
+Sunderland - Liverpool;2027-01-05T20:15:00Z;betclic_fr;Draw;3.83;4.394;-12.84;soccer_epl
 Le Mans FC - Lyon;2027-01-03T14:00:00Z;unibet_fr;Draw;3.3;3.786;-12.84;soccer_france_ligue_one
-Indiana Pacers - Orlando Magic;2026-12-31T20:10:00Z;pmu_fr;Orlando Magic;2.1;2.41;-12.86;basketball_nba
-Chelsea - Newcastle United;2027-01-03T14:00:00Z;pmu_fr;Newcastle United;3.85;4.425;-13.0;soccer_epl
+Arsenal - Brentford;2027-01-05T19:30:00Z;betclic_fr;Brentford;5.25;6.028;-12.9;soccer_epl
+Chelsea - Newcastle United;2027-01-03T14:00:00Z;pmu_fr;Draw;3.85;4.425;-13.0;soccer_epl
+Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;betclic_fr;Draw;3.18;3.655;-13.0;soccer_spain_la_liga
 Alavés - Real Sociedad;2027-01-10T13:00:00Z;unibet_fr;Alavés;2.05;2.357;-13.01;soccer_spain_la_liga
 Marseille - Lille;2027-01-15T19:45:00Z;unibet_fr;Lille;2.8;3.219;-13.03;soccer_france_ligue_one
+Sevilla - Celta Vigo;2027-01-11T20:00:00Z;pmu_fr;Draw;3.3;3.795;-13.03;soccer_spain_la_liga
+Villarreal - Sevilla;2027-01-03T13:00:00Z;betclic_fr;Sevilla;3.53;4.059;-13.04;soccer_spain_la_liga
 Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;unibet_fr;Rayo Vallecano;2.7;3.105;-13.05;soccer_spain_la_liga
-Málaga - Elche CF;2027-01-03T17:30:00Z;pmu_fr;Málaga;2.33;2.681;-13.11;soccer_spain_la_liga
+Valencia - Málaga;2027-01-10T15:15:00Z;pmu_fr;Málaga;5.0;5.755;-13.12;soccer_spain_la_liga
 Leeds United - Everton;2027-01-01T20:00:00Z;winamax_fr;Everton;4.3;4.95;-13.14;soccer_epl
+Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;winamax_fr;Milwaukee Bucks;4.2;4.836;-13.14;basketball_nba
+Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;betclic_fr;CA Osasuna;4.65;5.354;-13.15;soccer_spain_la_liga
+Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;winamax_fr;Charlotte Hornets;3.75;4.319;-13.17;basketball_nba
 Ipswich Town - Coventry City;2027-01-06T19:30:00Z;winamax_fr;Draw;3.3;3.801;-13.18;soccer_epl
 Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;pmu_fr;Le Mans FC;4.4;5.069;-13.2;soccer_france_ligue_one
-Paris FC - Toulouse;2027-01-17T14:00:00Z;winamax_fr;Draw;4.0;4.609;-13.21;soccer_france_ligue_one
 Paris FC - Toulouse;2027-01-17T14:00:00Z;pmu_fr;Draw;4.0;4.609;-13.21;soccer_france_ligue_one
+Paris FC - Toulouse;2027-01-17T14:00:00Z;winamax_fr;Draw;4.0;4.609;-13.21;soccer_france_ligue_one
 Leeds United - Manchester City;2027-01-06T20:15:00Z;unibet_fr;Draw;3.4;3.92;-13.25;soccer_epl
 Brentford - Crystal Palace;2027-01-02T15:00:00Z;unibet_fr;Crystal Palace;4.7;5.422;-13.31;soccer_epl
-Nottingham Forest - Fulham;2027-01-02T15:00:00Z;pmu_fr;Fulham;3.95;4.559;-13.35;soccer_epl
+Marseille - Lille;2027-01-15T19:45:00Z;betclic_fr;Draw;3.2;3.694;-13.37;soccer_france_ligue_one
+Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;betclic_fr;Rayo Vallecano;4.55;5.253;-13.38;soccer_spain_la_liga
 Lille - Strasbourg;2027-01-03T16:15:00Z;unibet_fr;Strasbourg;3.7;4.274;-13.43;soccer_france_ligue_one
 Elche CF - Getafe;2027-01-08T20:00:00Z;unibet_fr;Elche CF;2.15;2.484;-13.46;soccer_spain_la_liga
 Nottingham Forest - Fulham;2027-01-02T15:00:00Z;unibet_fr;Draw;3.3;3.814;-13.49;soccer_epl
-Nottingham Forest - Fulham;2027-01-02T15:00:00Z;pmu_fr;Draw;3.3;3.814;-13.49;soccer_epl
 Sunderland - Liverpool;2027-01-05T20:15:00Z;unibet_fr;Draw;3.8;4.394;-13.52;soccer_epl
+Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;pmu_fr;Draw;4.0;4.627;-13.55;soccer_epl
 Valencia - Málaga;2027-01-10T15:15:00Z;unibet_fr;Draw;3.6;4.164;-13.55;soccer_spain_la_liga
+Sevilla - Celta Vigo;2027-01-11T20:00:00Z;betclic_fr;Draw;3.28;3.795;-13.56;soccer_spain_la_liga
 Auxerre - Troyes;2027-01-16T19:45:00Z;unibet_fr;Troyes;2.25;2.604;-13.59;soccer_france_ligue_one
+Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;betclic_fr;Villarreal;3.3;3.819;-13.59;soccer_spain_la_liga
+Lorient - Auxerre;2027-01-02T20:00:00Z;betclic_fr;Auxerre;4.8;5.557;-13.62;soccer_france_ligue_one
+RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;betclic_fr;Draw;4.25;4.922;-13.65;soccer_france_ligue_one
 Rennes - RC Lens;2027-01-16T19:45:00Z;unibet_fr;Rennes;1.94;2.248;-13.69;soccer_france_ligue_one
 Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;winamax_fr;Real Racing Club de Santander;3.85;4.461;-13.7;soccer_spain_la_liga
+Alavés - Real Sociedad;2027-01-10T13:00:00Z;pmu_fr;Draw;3.35;3.883;-13.73;soccer_spain_la_liga
+Alavés - Real Sociedad;2027-01-10T13:00:00Z;betclic_fr;Draw;3.35;3.883;-13.73;soccer_spain_la_liga
+Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;pmu_fr;Draw;3.8;4.405;-13.74;soccer_epl
 Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;unibet_fr;Draw;3.8;4.405;-13.74;soccer_epl
+Sunderland - Liverpool;2027-01-05T20:15:00Z;betclic_fr;Sunderland;4.45;5.16;-13.76;soccer_epl
 Villarreal - Sevilla;2027-01-03T13:00:00Z;unibet_fr;Sevilla;3.5;4.059;-13.78;soccer_spain_la_liga
 Espanyol - Real Betis;2027-01-10T15:15:00Z;unibet_fr;Espanyol;2.75;3.192;-13.84;soccer_spain_la_liga
 Sunderland - Hull City;2027-01-02T15:00:00Z;unibet_fr;Hull City;3.7;4.297;-13.89;soccer_epl
-Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;unibet_fr;Milwaukee Bucks;4.05;4.706;-13.94;basketball_nba
 Arsenal - Brentford;2027-01-05T19:30:00Z;unibet_fr;Draw;4.2;4.881;-13.95;soccer_epl
-Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;winamax_fr;Charlotte Hornets;3.7;4.301;-13.98;basketball_nba
-Real Betis - Alavés;2027-01-04T20:00:00Z;pmu_fr;Alavés;4.25;4.944;-14.04;soccer_spain_la_liga
+Arsenal - Brentford;2027-01-05T19:30:00Z;betclic_fr;Draw;4.2;4.881;-13.95;soccer_epl
+Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;betclic_fr;Draw;3.98;4.627;-13.98;soccer_epl
+Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;pmu_fr;Draw;3.7;4.302;-13.99;soccer_spain_la_liga
 Bournemouth - Aston Villa;2027-01-02T17:30:00Z;unibet_fr;Draw;3.4;3.956;-14.06;soccer_epl
-Bournemouth - Aston Villa;2027-01-02T17:30:00Z;pmu_fr;Draw;3.4;3.956;-14.06;soccer_epl
 Toulouse - Angers;2027-01-02T20:00:00Z;unibet_fr;Draw;4.3;5.005;-14.09;soccer_france_ligue_one
-Alavés - Real Sociedad;2027-01-10T13:00:00Z;winamax_fr;Real Sociedad;2.7;3.143;-14.1;soccer_spain_la_liga
 Alavés - Real Sociedad;2027-01-10T13:00:00Z;unibet_fr;Real Sociedad;2.7;3.143;-14.1;soccer_spain_la_liga
-Chelsea - Newcastle United;2027-01-03T14:00:00Z;winamax_fr;Newcastle United;3.8;4.425;-14.13;soccer_epl
+Alavés - Real Sociedad;2027-01-10T13:00:00Z;winamax_fr;Real Sociedad;2.7;3.143;-14.1;soccer_spain_la_liga
 Chelsea - Newcastle United;2027-01-03T14:00:00Z;unibet_fr;Draw;3.8;4.425;-14.13;soccer_epl
+Chelsea - Newcastle United;2027-01-03T14:00:00Z;winamax_fr;Newcastle United;3.8;4.425;-14.13;soccer_epl
 Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;winamax_fr;Rayo Vallecano;4.5;5.253;-14.33;soccer_spain_la_liga
+Lyon - Lorient;2027-01-17T19:45:00Z;betclic_fr;Draw;3.35;3.915;-14.42;soccer_france_ligue_one
+Rennes - RC Lens;2027-01-16T19:45:00Z;betclic_fr;Draw;3.53;4.126;-14.45;soccer_france_ligue_one
+Crystal Palace - Chelsea;2027-01-06T19:30:00Z;betclic_fr;Crystal Palace;3.95;4.62;-14.5;soccer_epl
 Fulham - Tottenham Hotspur;2027-01-06T19:30:00Z;winamax_fr;Draw;3.3;3.863;-14.58;soccer_epl
-RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;unibet_fr;Draw;4.2;4.922;-14.66;soccer_france_ligue_one
 RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;pmu_fr;Draw;4.2;4.922;-14.66;soccer_france_ligue_one
+RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;unibet_fr;Draw;4.2;4.922;-14.66;soccer_france_ligue_one
 Sunderland - Liverpool;2027-01-05T20:15:00Z;unibet_fr;Sunderland;4.4;5.16;-14.73;soccer_epl
-Valencia - Málaga;2027-01-10T15:15:00Z;pmu_fr;Draw;3.55;4.164;-14.75;soccer_spain_la_liga
 Toulouse - Angers;2027-01-02T20:00:00Z;winamax_fr;Angers;5.9;6.924;-14.79;soccer_france_ligue_one
+Nottingham Forest - Hull City;2027-01-05T19:30:00Z;betclic_fr;Draw;3.83;4.497;-14.84;soccer_epl
+Brentford - Crystal Palace;2027-01-02T15:00:00Z;pmu_fr;Draw;4.0;4.698;-14.86;soccer_epl
+Nottingham Forest - Fulham;2027-01-02T15:00:00Z;betclic_fr;Fulham;3.88;4.559;-14.89;soccer_epl
+Auxerre - Troyes;2027-01-16T19:45:00Z;betclic_fr;Draw;3.27;3.844;-14.93;soccer_france_ligue_one
+Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;betclic_fr;Draw;3.6;4.233;-14.95;soccer_spain_la_liga
+Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;pmu_fr;Draw;3.9;4.587;-14.98;soccer_spain_la_liga
 Alavés - Real Sociedad;2027-01-10T13:00:00Z;unibet_fr;Draw;3.3;3.883;-15.02;soccer_spain_la_liga
 Paris FC - Le Havre;2027-01-03T16:15:00Z;pmu_fr;Le Havre;8.5;10.005;-15.04;soccer_france_ligue_one
 Toulouse - Angers;2027-01-02T20:00:00Z;pmu_fr;Draw;4.25;5.005;-15.09;soccer_france_ligue_one
-Deportivo La Coruña - Rayo Vallecano;2027-01-09T15:15:00Z;pmu_fr;Draw;3.1;3.655;-15.19;soccer_spain_la_liga
-Espanyol - Real Betis;2027-01-10T15:15:00Z;pmu_fr;Real Betis;2.04;2.407;-15.25;soccer_spain_la_liga
-Chelsea - Newcastle United;2027-01-03T14:00:00Z;pmu_fr;Draw;3.75;4.425;-15.26;soccer_epl
+Paris FC - Toulouse;2027-01-17T14:00:00Z;betclic_fr;Toulouse;4.15;4.894;-15.21;soccer_france_ligue_one
 Minnesota Timberwolves - Denver Nuggets;2026-12-31T21:10:00Z;pmu_fr;Minnesota Timberwolves;1.93;2.277;-15.26;basketball_nba
-Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;pmu_fr;Los Angeles Clippers;4.9;5.786;-15.32;basketball_nba
+Nice - Le Havre;2027-01-16T19:45:00Z;betclic_fr;Draw;4.15;4.899;-15.29;soccer_france_ligue_one
+Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;pmu_fr;Los Angeles Clippers;4.9;5.791;-15.38;basketball_nba
+Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;betclic_fr;Los Angeles Clippers;4.9;5.791;-15.38;basketball_nba
 Arsenal - Brentford;2027-01-05T19:30:00Z;unibet_fr;Brentford;5.1;6.028;-15.39;soccer_epl
 Lorient - Auxerre;2027-01-02T20:00:00Z;unibet_fr;Auxerre;4.7;5.557;-15.42;soccer_france_ligue_one
-Málaga - Elche CF;2027-01-03T17:30:00Z;pmu_fr;Draw;3.2;3.786;-15.47;soccer_spain_la_liga
+Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;betclic_fr;Draw;4.05;4.788;-15.42;soccer_spain_la_liga
 Nottingham Forest - Hull City;2027-01-05T19:30:00Z;unibet_fr;Draw;3.8;4.497;-15.5;soccer_epl
 Crystal Palace - Chelsea;2027-01-06T19:30:00Z;winamax_fr;Draw;3.55;4.202;-15.52;soccer_epl
+Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;pmu_fr;Real Racing Club de Santander;11.5;13.613;-15.52;soccer_spain_la_liga
 Nottingham Forest - Fulham;2027-01-02T15:00:00Z;winamax_fr;Fulham;3.85;4.559;-15.54;soccer_epl
+Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;betclic_fr;Draw;3.55;4.204;-15.56;soccer_france_ligue_one
 Crystal Palace - Chelsea;2027-01-06T19:30:00Z;unibet_fr;Crystal Palace;3.9;4.62;-15.58;soccer_epl
 Sevilla - Celta Vigo;2027-01-11T20:00:00Z;unibet_fr;Draw;3.2;3.795;-15.67;soccer_spain_la_liga
 Lyon - Lorient;2027-01-17T19:45:00Z;unibet_fr;Draw;3.3;3.915;-15.7;soccer_france_ligue_one
 Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;unibet_fr;Draw;3.9;4.627;-15.71;soccer_epl
-Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;pmu_fr;Draw;3.9;4.627;-15.71;soccer_epl
 Sunderland - Liverpool;2027-01-05T20:15:00Z;winamax_fr;Draw;3.7;4.394;-15.79;soccer_epl
-Villarreal - Sevilla;2027-01-03T13:00:00Z;pmu_fr;Draw;3.5;4.156;-15.79;soccer_spain_la_liga
 Leeds United - Manchester City;2027-01-06T20:15:00Z;winamax_fr;Draw;3.3;3.92;-15.81;soccer_epl
 Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;winamax_fr;CA Osasuna;4.5;5.354;-15.95;soccer_spain_la_liga
-Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;pmu_fr;CA Osasuna;4.5;5.354;-15.95;soccer_spain_la_liga
-Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;pmu_fr;Draw;3.7;4.405;-16.01;soccer_epl
+Real Betis - Alavés;2027-01-04T20:00:00Z;pmu_fr;Draw;3.75;4.464;-15.99;soccer_spain_la_liga
 Paris FC - Le Havre;2027-01-03T16:15:00Z;pmu_fr;Draw;5.1;6.072;-16.01;soccer_france_ligue_one
+Paris FC - Le Havre;2027-01-03T16:15:00Z;betclic_fr;Draw;5.1;6.072;-16.01;soccer_france_ligue_one
 Everton - Aston Villa;2027-01-05T19:30:00Z;winamax_fr;Everton;2.5;2.977;-16.02;soccer_epl
 Marseille - Lille;2027-01-15T19:45:00Z;unibet_fr;Draw;3.1;3.694;-16.07;soccer_france_ligue_one
-Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;pmu_fr;Milwaukee Bucks;3.95;4.706;-16.07;basketball_nba
 CA Osasuna - Barcelona;2027-01-10T20:00:00Z;winamax_fr;Draw;6.5;7.747;-16.1;soccer_spain_la_liga
 RC Lens - Paris Saint Germain;2027-01-03T19:45:00Z;winamax_fr;RC Lens;4.4;5.251;-16.21;soccer_france_ligue_one
-Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;winamax_fr;Villarreal;3.2;3.819;-16.21;soccer_spain_la_liga
 Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;unibet_fr;Villarreal;3.2;3.819;-16.21;soccer_spain_la_liga
-Villarreal - Sevilla;2027-01-03T13:00:00Z;pmu_fr;Sevilla;3.4;4.059;-16.24;soccer_spain_la_liga
-Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;unibet_fr;Charlotte Hornets;3.6;4.301;-16.3;basketball_nba
+Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;winamax_fr;Villarreal;3.2;3.819;-16.21;soccer_spain_la_liga
+Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;pmu_fr;Rayo Vallecano;4.4;5.253;-16.24;soccer_spain_la_liga
+Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;unibet_fr;Milwaukee Bucks;4.05;4.836;-16.24;basketball_nba
 Lyon - Lorient;2027-01-17T19:45:00Z;winamax_fr;Lorient;3.9;4.668;-16.45;soccer_france_ligue_one
 Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;unibet_fr;Draw;4.0;4.788;-16.46;soccer_spain_la_liga
+Brighton and Hove Albion - Bournemouth;2027-01-05T19:30:00Z;betclic_fr;Draw;3.83;4.588;-16.52;soccer_epl
 Manchester City - Tottenham Hotspur;2027-01-03T16:30:00Z;winamax_fr;Tottenham Hotspur;4.1;4.912;-16.53;soccer_epl
 Valencia - Málaga;2027-01-10T15:15:00Z;winamax_fr;Málaga;4.8;5.755;-16.59;soccer_spain_la_liga
-Valencia - Málaga;2027-01-10T15:15:00Z;pmu_fr;Málaga;4.8;5.755;-16.59;soccer_spain_la_liga
 Nottingham Forest - Fulham;2027-01-02T15:00:00Z;unibet_fr;Fulham;3.8;4.559;-16.64;soccer_epl
+Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;unibet_fr;Charlotte Hornets;3.6;4.319;-16.64;basketball_nba
 Auxerre - Troyes;2027-01-16T19:45:00Z;unibet_fr;Draw;3.2;3.844;-16.75;soccer_france_ligue_one
+Lyon - Lorient;2027-01-17T19:45:00Z;betclic_fr;Lorient;3.88;4.668;-16.88;soccer_france_ligue_one
+New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;winamax_fr;New Orleans Pelicans;5.8;6.98;-16.9;basketball_nba
 Espanyol - Real Betis;2027-01-10T15:15:00Z;unibet_fr;Real Betis;2.0;2.407;-16.91;soccer_spain_la_liga
 Toulouse - Angers;2027-01-02T20:00:00Z;pmu_fr;Angers;5.75;6.924;-16.95;soccer_france_ligue_one
-Brentford - Crystal Palace;2027-01-02T15:00:00Z;pmu_fr;Draw;3.9;4.698;-16.99;soccer_epl
-Sevilla - Celta Vigo;2027-01-11T20:00:00Z;pmu_fr;Draw;3.15;3.795;-16.99;soccer_spain_la_liga
+Toulouse - Angers;2027-01-02T20:00:00Z;betclic_fr;Angers;5.75;6.924;-16.95;soccer_france_ligue_one
 Sevilla - Celta Vigo;2027-01-11T20:00:00Z;winamax_fr;Celta Vigo;3.8;4.582;-17.06;soccer_spain_la_liga
-Sevilla - Celta Vigo;2027-01-11T20:00:00Z;pmu_fr;Celta Vigo;3.8;4.582;-17.06;soccer_spain_la_liga
 Brighton and Hove Albion - Manchester United;2027-01-02T12:30:00Z;winamax_fr;Manchester United;3.5;4.222;-17.1;soccer_epl
+Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;betclic_fr;Le Mans FC;4.2;5.069;-17.14;soccer_france_ligue_one
 Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;winamax_fr;Le Mans FC;4.2;5.069;-17.14;soccer_france_ligue_one
 Liverpool - Coventry City;2027-01-02T15:00:00Z;winamax_fr;Draw;6.5;7.846;-17.15;soccer_epl
+AS Monaco - Brest;2027-01-17T16:15:00Z;betclic_fr;Draw;3.8;4.587;-17.15;soccer_france_ligue_one
 Brighton and Hove Albion - Bournemouth;2027-01-05T19:30:00Z;unibet_fr;Draw;3.8;4.588;-17.18;soccer_epl
 Lorient - Auxerre;2027-01-02T20:00:00Z;pmu_fr;Auxerre;4.6;5.557;-17.22;soccer_france_ligue_one
 Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;unibet_fr;Draw;3.5;4.233;-17.31;soccer_spain_la_liga
-Athletic Bilbao - Villarreal;2027-01-10T17:30:00Z;pmu_fr;Draw;3.5;4.233;-17.31;soccer_spain_la_liga
+CA Osasuna - Barcelona;2027-01-10T20:00:00Z;pmu_fr;Draw;6.4;7.747;-17.39;soccer_spain_la_liga
 Arsenal - Ipswich Town;2027-01-02T15:00:00Z;winamax_fr;Draw;7.75;9.385;-17.42;soccer_epl
-Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;pmu_fr;Draw;3.55;4.302;-17.47;soccer_spain_la_liga
+Valencia - Málaga;2027-01-10T15:15:00Z;betclic_fr;Málaga;4.75;5.755;-17.46;soccer_spain_la_liga
 Villarreal - Sevilla;2027-01-03T13:00:00Z;winamax_fr;Sevilla;3.35;4.059;-17.47;soccer_spain_la_liga
-Espanyol - Barcelona;2027-01-02T20:00:00Z;winamax_fr;Draw;8.0;9.706;-17.58;soccer_spain_la_liga
+Sevilla - Celta Vigo;2027-01-11T20:00:00Z;betclic_fr;Celta Vigo;3.78;4.582;-17.5;soccer_spain_la_liga
+Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;pmu_fr;Draw;3.95;4.788;-17.51;soccer_spain_la_liga
+Espanyol - Barcelona;2027-01-02T20:00:00Z;pmu_fr;Draw;8.0;9.706;-17.58;soccer_spain_la_liga
 Espanyol - Barcelona;2027-01-02T20:00:00Z;unibet_fr;Draw;8.0;9.706;-17.58;soccer_spain_la_liga
+Espanyol - Barcelona;2027-01-02T20:00:00Z;winamax_fr;Draw;8.0;9.706;-17.58;soccer_spain_la_liga
 Rennes - RC Lens;2027-01-16T19:45:00Z;unibet_fr;Draw;3.4;4.126;-17.6;soccer_france_ligue_one
-Alavés - Real Sociedad;2027-01-10T13:00:00Z;pmu_fr;Draw;3.2;3.883;-17.6;soccer_spain_la_liga
-New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;winamax_fr;New Orleans Pelicans;5.8;7.039;-17.6;basketball_nba
+AS Monaco - Brest;2027-01-17T16:15:00Z;betclic_fr;Brest;4.45;5.403;-17.64;soccer_france_ligue_one
 Nottingham Forest - Hull City;2027-01-05T19:30:00Z;winamax_fr;Draw;3.7;4.497;-17.73;soccer_epl
+Paris FC - Toulouse;2027-01-17T14:00:00Z;betclic_fr;Draw;3.78;4.609;-17.98;soccer_france_ligue_one
 Leeds United - Manchester City;2027-01-06T20:15:00Z;winamax_fr;Leeds United;2.75;3.355;-18.02;soccer_epl
 Arsenal - Brentford;2027-01-05T19:30:00Z;winamax_fr;Draw;4.0;4.881;-18.04;soccer_epl
-Real Sociedad - CA Osasuna;2027-01-02T17:30:00Z;pmu_fr;Draw;3.75;4.587;-18.25;soccer_spain_la_liga
-Paris FC - Toulouse;2027-01-17T14:00:00Z;winamax_fr;Toulouse;4.0;4.894;-18.27;soccer_france_ligue_one
 Paris FC - Toulouse;2027-01-17T14:00:00Z;unibet_fr;Toulouse;4.0;4.894;-18.27;soccer_france_ligue_one
+Paris FC - Toulouse;2027-01-17T14:00:00Z;winamax_fr;Toulouse;4.0;4.894;-18.27;soccer_france_ligue_one
+Atlanta Hawks - Milwaukee Bucks;2026-12-31T20:10:00Z;pmu_fr;Milwaukee Bucks;3.95;4.836;-18.31;basketball_nba
 Nice - Le Havre;2027-01-16T19:45:00Z;unibet_fr;Draw;4.0;4.899;-18.35;soccer_france_ligue_one
+Liverpool - Coventry City;2027-01-02T15:00:00Z;betclic_fr;Draw;6.4;7.846;-18.43;soccer_epl
 AS Monaco - Brest;2027-01-17T16:15:00Z;winamax_fr;Brest;4.4;5.403;-18.57;soccer_france_ligue_one
 Lyon - Lorient;2027-01-17T19:45:00Z;unibet_fr;Lorient;3.8;4.668;-18.59;soccer_france_ligue_one
-Charlotte Hornets - San Antonio Spurs;2026-12-31T18:10:00Z;pmu_fr;Charlotte Hornets;3.5;4.301;-18.63;basketball_nba
+Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;pmu_fr;Draw;7.5;9.222;-18.68;soccer_spain_la_liga
 Nice - Le Havre;2027-01-16T19:45:00Z;pmu_fr;Le Havre;5.4;6.643;-18.71;soccer_france_ligue_one
-Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;winamax_fr;Los Angeles Clippers;4.7;5.786;-18.77;basketball_nba
+Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;winamax_fr;Los Angeles Clippers;4.7;5.791;-18.83;basketball_nba
 Brentford - Crystal Palace;2027-01-02T15:00:00Z;winamax_fr;Crystal Palace;4.4;5.422;-18.85;soccer_epl
 Brighton and Hove Albion - Bournemouth;2027-01-05T19:30:00Z;winamax_fr;Bournemouth;3.85;4.748;-18.91;soccer_epl
 Toulouse - Angers;2027-01-02T20:00:00Z;unibet_fr;Angers;5.6;6.924;-19.12;soccer_france_ligue_one
 Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;unibet_fr;Le Mans FC;4.1;5.069;-19.12;soccer_france_ligue_one
 Strasbourg - Le Mans FC;2027-01-16T19:45:00Z;unibet_fr;Draw;3.4;4.204;-19.13;soccer_france_ligue_one
-Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;pmu_fr;Real Racing Club de Santander;11.0;13.613;-19.19;soccer_spain_la_liga
 Sevilla - Celta Vigo;2027-01-11T20:00:00Z;unibet_fr;Celta Vigo;3.7;4.582;-19.24;soccer_spain_la_liga
 Paris FC - Le Havre;2027-01-03T16:15:00Z;unibet_fr;Draw;4.9;6.072;-19.31;soccer_france_ligue_one
 AS Monaco - Brest;2027-01-17T16:15:00Z;unibet_fr;Draw;3.7;4.587;-19.33;soccer_france_ligue_one
-Real Betis - Alavés;2027-01-04T20:00:00Z;pmu_fr;Draw;3.6;4.464;-19.35;soccer_spain_la_liga
 Brighton and Hove Albion - Bournemouth;2027-01-05T19:30:00Z;winamax_fr;Draw;3.7;4.588;-19.36;soccer_epl
+CA Osasuna - Barcelona;2027-01-10T20:00:00Z;pmu_fr;CA Osasuna;10.0;12.41;-19.42;soccer_spain_la_liga
+Nottingham Forest - Hull City;2027-01-05T19:30:00Z;betclic_fr;Hull City;5.1;6.34;-19.56;soccer_epl
 Paris FC - Toulouse;2027-01-17T14:00:00Z;unibet_fr;Draw;3.7;4.609;-19.72;soccer_france_ligue_one
 Fulham - Tottenham Hotspur;2027-01-06T19:30:00Z;winamax_fr;Fulham;2.9;3.619;-19.87;soccer_epl
-Rayo Vallecano - Atlético Madrid;2027-01-02T13:00:00Z;pmu_fr;Rayo Vallecano;4.2;5.253;-20.04;soccer_spain_la_liga
 Valencia - Málaga;2027-01-10T15:15:00Z;unibet_fr;Málaga;4.6;5.755;-20.07;soccer_spain_la_liga
+Liverpool - Coventry City;2027-01-02T15:00:00Z;pmu_fr;Draw;6.25;7.846;-20.34;soccer_epl
 AS Monaco - Brest;2027-01-17T16:15:00Z;unibet_fr;Brest;4.3;5.403;-20.42;soccer_france_ligue_one
 Ipswich Town - Coventry City;2027-01-06T19:30:00Z;winamax_fr;Coventry City;2.8;3.524;-20.53;soccer_epl
 Liverpool - Coventry City;2027-01-02T15:00:00Z;unibet_fr;Draw;6.2;7.846;-20.97;soccer_epl
 Nottingham Forest - Hull City;2027-01-05T19:30:00Z;unibet_fr;Hull City;5.0;6.34;-21.14;soccer_epl
-Real Racing Club de Santander - Athletic Bilbao;2027-01-03T17:30:00Z;pmu_fr;Draw;3.75;4.788;-21.68;soccer_spain_la_liga
+New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;betclic_fr;New Orleans Pelicans;5.5;6.98;-21.2;basketball_nba
+Liverpool - Coventry City;2027-01-02T15:00:00Z;pmu_fr;Coventry City;9.5;12.078;-21.34;soccer_epl
+Liverpool - Coventry City;2027-01-02T15:00:00Z;betclic_fr;Coventry City;9.5;12.078;-21.34;soccer_epl
 Nice - Le Havre;2027-01-16T19:45:00Z;winamax_fr;Le Havre;5.2;6.643;-21.72;soccer_france_ligue_one
 Crystal Palace - Chelsea;2027-01-06T19:30:00Z;winamax_fr;Crystal Palace;3.6;4.62;-22.07;soccer_epl
-Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;unibet_fr;Los Angeles Clippers;4.5;5.786;-22.23;basketball_nba
-Liverpool - Coventry City;2027-01-02T15:00:00Z;pmu_fr;Draw;6.1;7.846;-22.25;soccer_epl
+Cleveland Cavaliers - Los Angeles Clippers;2026-12-31T20:10:00Z;unibet_fr;Los Angeles Clippers;4.5;5.791;-22.29;basketball_nba
 Paris FC - Le Havre;2027-01-03T16:15:00Z;winamax_fr;Le Havre;7.75;10.005;-22.53;soccer_france_ligue_one
-CA Osasuna - Barcelona;2027-01-10T20:00:00Z;pmu_fr;Draw;6.0;7.747;-22.55;soccer_spain_la_liga
-Espanyol - Barcelona;2027-01-02T20:00:00Z;pmu_fr;Draw;7.5;9.706;-22.73;soccer_spain_la_liga
+Espanyol - Barcelona;2027-01-02T20:00:00Z;betclic_fr;Draw;7.5;9.706;-22.73;soccer_spain_la_liga
 Sunderland - Liverpool;2027-01-05T20:15:00Z;winamax_fr;Sunderland;3.95;5.16;-23.45;soccer_epl
-CA Osasuna - Barcelona;2027-01-10T20:00:00Z;pmu_fr;CA Osasuna;9.5;12.41;-23.45;soccer_spain_la_liga
 Angers - Paris Saint Germain;2027-01-16T16:15:00Z;pmu_fr;Angers;12.5;16.372;-23.65;soccer_france_ligue_one
+CA Osasuna - Barcelona;2027-01-10T20:00:00Z;betclic_fr;Draw;5.9;7.747;-23.84;soccer_spain_la_liga
 Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;winamax_fr;Draw;7.0;9.222;-24.1;soccer_spain_la_liga
+Nice - Le Havre;2027-01-16T19:45:00Z;betclic_fr;Le Havre;5.0;6.643;-24.73;soccer_france_ligue_one
+Arsenal - Ipswich Town;2027-01-02T15:00:00Z;betclic_fr;Ipswich Town;13.5;17.95;-24.79;soccer_epl
 Arsenal - Ipswich Town;2027-01-02T15:00:00Z;winamax_fr;Ipswich Town;13.5;17.95;-24.79;soccer_epl
 Arsenal - Brentford;2027-01-05T19:30:00Z;winamax_fr;Brentford;4.5;6.028;-25.34;soccer_epl
-Liverpool - Coventry City;2027-01-02T15:00:00Z;winamax_fr;Coventry City;9.0;12.078;-25.48;soccer_epl
+Arsenal - Ipswich Town;2027-01-02T15:00:00Z;betclic_fr;Draw;7.0;9.385;-25.41;soccer_epl
 Liverpool - Coventry City;2027-01-02T15:00:00Z;unibet_fr;Coventry City;9.0;12.078;-25.48;soccer_epl
-Liverpool - Coventry City;2027-01-02T15:00:00Z;pmu_fr;Coventry City;9.0;12.078;-25.48;soccer_epl
-Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;pmu_fr;Draw;6.75;9.222;-26.81;soccer_spain_la_liga
+Liverpool - Coventry City;2027-01-02T15:00:00Z;winamax_fr;Coventry City;9.0;12.078;-25.48;soccer_epl
 Nottingham Forest - Hull City;2027-01-05T19:30:00Z;winamax_fr;Hull City;4.6;6.34;-27.44;soccer_epl
+Paris FC - Le Havre;2027-01-03T16:15:00Z;betclic_fr;Le Havre;7.25;10.005;-27.53;soccer_france_ligue_one
 Arsenal - Ipswich Town;2027-01-02T15:00:00Z;unibet_fr;Draw;6.8;9.385;-27.54;soccer_epl
+Arsenal - Ipswich Town;2027-01-02T15:00:00Z;pmu_fr;Ipswich Town;13.0;17.95;-27.58;soccer_epl
 Arsenal - Ipswich Town;2027-01-02T15:00:00Z;unibet_fr;Ipswich Town;13.0;17.95;-27.58;soccer_epl
 CA Osasuna - Barcelona;2027-01-10T20:00:00Z;unibet_fr;Draw;5.6;7.747;-27.72;soccer_spain_la_liga
 Nice - Le Havre;2027-01-16T19:45:00Z;unibet_fr;Le Havre;4.8;6.643;-27.74;soccer_france_ligue_one
 Real Madrid - Getafe;2027-01-03T15:15:00Z;unibet_fr;Draw;12.0;16.676;-28.04;soccer_spain_la_liga
+Arsenal - Ipswich Town;2027-01-02T15:00:00Z;pmu_fr;Draw;6.75;9.385;-28.07;soccer_epl
+New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;pmu_fr;New Orleans Pelicans;5.0;6.98;-28.36;basketball_nba
 Angers - Paris Saint Germain;2027-01-16T16:15:00Z;winamax_fr;Draw;7.25;10.169;-28.7;soccer_france_ligue_one
-New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;pmu_fr;New Orleans Pelicans;5.0;7.039;-28.97;basketball_nba
 Paris FC - Le Havre;2027-01-03T16:15:00Z;unibet_fr;Le Havre;7.1;10.005;-29.03;soccer_france_ligue_one
-Arsenal - Ipswich Town;2027-01-02T15:00:00Z;pmu_fr;Ipswich Town;12.5;17.95;-30.36;soccer_epl
+Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;betclic_fr;Draw;6.4;9.222;-30.6;soccer_spain_la_liga
 Angers - Paris Saint Germain;2027-01-16T16:15:00Z;pmu_fr;Draw;7.0;10.169;-31.16;soccer_france_ligue_one
-Arsenal - Ipswich Town;2027-01-02T15:00:00Z;pmu_fr;Draw;6.4;9.385;-31.8;soccer_epl
-New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;unibet_fr;New Orleans Pelicans;4.8;7.039;-31.81;basketball_nba
+New Orleans Pelicans - Los Angeles Lakers;2027-01-01T01:10:00Z;unibet_fr;New Orleans Pelicans;4.8;6.98;-31.23;basketball_nba
+Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;betclic_fr;Real Racing Club de Santander;9.25;13.613;-32.05;soccer_spain_la_liga
+Espanyol - Barcelona;2027-01-02T20:00:00Z;pmu_fr;Espanyol;13.0;19.3;-32.64;soccer_spain_la_liga
 Espanyol - Barcelona;2027-01-02T20:00:00Z;unibet_fr;Espanyol;13.0;19.3;-32.64;soccer_spain_la_liga
+CA Osasuna - Barcelona;2027-01-10T20:00:00Z;betclic_fr;CA Osasuna;8.25;12.41;-33.52;soccer_spain_la_liga
+Real Madrid - Getafe;2027-01-03T15:15:00Z;pmu_fr;Draw;11.0;16.676;-34.04;soccer_spain_la_liga
 Real Madrid - Getafe;2027-01-03T15:15:00Z;winamax_fr;Draw;11.0;16.676;-34.04;soccer_spain_la_liga
 Espanyol - Barcelona;2027-01-02T20:00:00Z;winamax_fr;Espanyol;12.5;19.3;-35.23;soccer_spain_la_liga
-Espanyol - Barcelona;2027-01-02T20:00:00Z;pmu_fr;Espanyol;12.5;19.3;-35.23;soccer_spain_la_liga
+Real Madrid - Getafe;2027-01-03T15:15:00Z;betclic_fr;Getafe;22.0;34.456;-36.15;soccer_spain_la_liga
 Real Madrid - Getafe;2027-01-03T15:15:00Z;winamax_fr;Getafe;22.0;34.456;-36.15;soccer_spain_la_liga
 CA Osasuna - Barcelona;2027-01-10T20:00:00Z;unibet_fr;CA Osasuna;7.8;12.41;-37.15;soccer_spain_la_liga
+Angers - Paris Saint Germain;2027-01-16T16:15:00Z;betclic_fr;Angers;10.25;16.372;-37.39;soccer_france_ligue_one
 CA Osasuna - Barcelona;2027-01-10T20:00:00Z;winamax_fr;CA Osasuna;7.75;12.41;-37.55;soccer_spain_la_liga
 Atlético Madrid - Real Racing Club de Santander;2027-01-09T13:00:00Z;winamax_fr;Real Racing Club de Santander;8.5;13.613;-37.56;soccer_spain_la_liga
+Angers - Paris Saint Germain;2027-01-16T16:15:00Z;betclic_fr;Draw;6.25;10.169;-38.54;soccer_france_ligue_one
 Angers - Paris Saint Germain;2027-01-16T16:15:00Z;winamax_fr;Angers;10.0;16.372;-38.92;soccer_france_ligue_one
-Real Madrid - Getafe;2027-01-03T15:15:00Z;pmu_fr;Draw;10.0;16.676;-40.03;soccer_spain_la_liga
+Real Madrid - Getafe;2027-01-03T15:15:00Z;pmu_fr;Getafe;21.0;34.456;-39.05;soccer_spain_la_liga
+Espanyol - Barcelona;2027-01-02T20:00:00Z;betclic_fr;Espanyol;11.75;19.3;-39.12;soccer_spain_la_liga
 Real Madrid - Getafe;2027-01-03T15:15:00Z;unibet_fr;Getafe;20.0;34.456;-41.96;soccer_spain_la_liga
 Angers - Paris Saint Germain;2027-01-16T16:15:00Z;unibet_fr;Angers;9.5;16.372;-41.97;soccer_france_ligue_one
+Real Madrid - Levante;2027-01-09T20:00:00Z;pmu_fr;Levante;23.0;40.118;-42.67;soccer_spain_la_liga
 Angers - Paris Saint Germain;2027-01-16T16:15:00Z;unibet_fr;Draw;5.8;10.169;-42.96;soccer_france_ligue_one
 Real Madrid - Levante;2027-01-09T20:00:00Z;winamax_fr;Draw;14.0;24.904;-43.78;soccer_spain_la_liga
-Real Madrid - Getafe;2027-01-03T15:15:00Z;pmu_fr;Getafe;19.0;34.456;-44.86;soccer_spain_la_liga
-Real Madrid - Levante;2027-01-09T20:00:00Z;pmu_fr;Levante;21.0;40.118;-47.65;soccer_spain_la_liga
+Real Madrid - Getafe;2027-01-03T15:15:00Z;betclic_fr;Draw;9.25;16.676;-44.53;soccer_spain_la_liga
 Real Madrid - Levante;2027-01-09T20:00:00Z;winamax_fr;Levante;20.0;40.118;-50.15;soccer_spain_la_liga
+Real Madrid - Levante;2027-01-09T20:00:00Z;pmu_fr;Draw;11.5;24.904;-53.82;soccer_spain_la_liga
 Real Madrid - Levante;2027-01-09T20:00:00Z;unibet_fr;Levante;18.0;40.118;-55.13;soccer_spain_la_liga
-Real Madrid - Levante;2027-01-09T20:00:00Z;pmu_fr;Draw;11.0;24.904;-55.83;soccer_spain_la_liga
+Real Madrid - Levante;2027-01-09T20:00:00Z;betclic_fr;Levante;17.75;40.118;-55.76;soccer_spain_la_liga
 Real Madrid - Levante;2027-01-09T20:00:00Z;unibet_fr;Draw;9.5;24.904;-61.85;soccer_spain_la_liga
+Real Madrid - Levante;2027-01-09T20:00:00Z;betclic_fr;Draw;9.25;24.904;-62.86;soccer_spain_la_liga
