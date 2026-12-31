@@ -10,6 +10,8 @@ SEUIL = 0.02            # alerte à partir de +2 %
 FRAICHEUR_MAX_S = 300   # écart maximal d'horodatage entre Pinnacle et la cote FR
 FRANCAIS = {"winamax_fr", "betclic_fr", "unibet_fr", "pmu_fr"}
 JOURNAL = Path(__file__).with_name("values.csv")
+RELEVE = Path(__file__).with_name("releve.csv")   # tous les écarts du dernier relevé
+TOP = 10
 
 
 def heure(texte):
@@ -94,10 +96,34 @@ def noter(value):
         w.writerow(ligne)
 
 
+def resume(toutes):
+    """Les meilleurs écarts, même négatifs ; un pari = une ligne avec sa meilleure cote."""
+    paris = {}
+    for v in sorted(toutes, key=lambda v: -v["avantage_pct"]):
+        cle = (v["match"], v["debut"], v["pari"])
+        if cle not in paris:
+            paris[cle] = {**v, "books": [v["book"]]}
+        elif v["cote"] == paris[cle]["cote"]:
+            paris[cle]["books"].append(v["book"])
+    return [f'{v["avantage_pct"]:+.2f} % | {v["match"]} | {v["pari"]} @ {v["cote"]} '
+            f'({", ".join(b.removesuffix("_fr") for b in sorted(v["books"]))}) | juste {v["juste_cote"]}'
+            for v in list(paris.values())[:TOP]]
+
+
+def ecrire_releve(toutes):
+    if not toutes:
+        return
+    with RELEVE.open("w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=toutes[0], delimiter=";")
+        w.writeheader()
+        w.writerows(sorted(toutes, key=lambda v: -v["avantage_pct"]))
+
+
 def main():
     cle_api = os.environ["ODDS_API_KEY"].strip()
     deja = deja_signalees()
     reussis, restant, total, echec_envoi = 0, "?", 0, False
+    toutes = []
     for championnat in CHAMPIONNATS:
         try:
             matchs, restant = relever(cle_api, championnat)
@@ -108,7 +134,9 @@ def main():
             print(f"{championnat} : {type(e).__name__}")
             continue
         reussis += 1
-        values = chercher_values(matchs, datetime.now(timezone.utc))
+        ecarts = chercher_values(matchs, datetime.now(timezone.utc), seuil=-1)
+        toutes += ecarts
+        values = [v for v in ecarts if v["avantage_pct"] >= SEUIL * 100]
         print(f"{championnat} : {len(values)} value(s), {restant} crédits restants")
         for v in values:
             if identifiant(v) in deja:
@@ -122,10 +150,13 @@ def main():
                 total += 1
             else:
                 echec_envoi = True
-    if os.getenv("MANUEL") == "true":
-        ok = telegram(f"Scanner OK : {reussis}/{len(CHAMPIONNATS)} championnats relevés, "
-                      f"{total} nouvelle(s) value(s), {restant} crédits restants.")
-        echec_envoi = echec_envoi or not ok
+    ecrire_releve(toutes)
+    bilan = (f"Relevé : {reussis}/{len(CHAMPIONNATS)} championnats, {len(toutes)} cotes comparées, "
+             f"{total} nouvelle(s) value(s), {restant} crédits restants.")
+    texte = "\n\n".join([bilan, *resume(toutes)])
+    print(texte)
+    if not telegram(texte):
+        echec_envoi = True
     if not reussis or echec_envoi:
         sys.exit(1)
 
