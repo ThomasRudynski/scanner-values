@@ -1,0 +1,26 @@
+name: Suivi CLV
+on:
+  schedule:
+    # Toutes les 30 min ; un crédit seulement si un coup d'envoi approche
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: scan
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relevé
+        run: python3 clv.py
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      - name: Sauvegarde du journal
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in suivi.csv; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet || (git commit -m "Cotes de clôture" && git push)

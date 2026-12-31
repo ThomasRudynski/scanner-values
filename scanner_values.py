@@ -148,6 +148,8 @@ def main():
             continue
         reussis += 1
         ecarts = chercher_values(matchs, datetime.now(timezone.utc), seuil=-1)
+        for v in ecarts:
+            v["championnat"] = championnat
         toutes += ecarts
         values = [v for v in ecarts if v["avantage_pct"] >= SEUIL * 100]
         print(f"{championnat} : {len(values)} value(s), {restant} crédits restants")
@@ -164,9 +166,12 @@ def main():
             else:
                 echec_envoi = True
     ecrire_releve(toutes)
+    import clv
+    maintenant = datetime.now(timezone.utc)
+    clv.suivre(toutes, maintenant)
     bilan = (f"Relevé : {reussis}/{len(CHAMPIONNATS)} championnats, {len(toutes)} cotes comparées, "
              f"{total} nouvelle(s) value(s), {restant} crédits restants.")
-    texte = "\n\n".join([bilan, *resume(toutes)])
+    texte = "\n\n".join([bilan, clv.bilan(maintenant), *resume(toutes)])
     print(texte)
     if not telegram(texte):
         echec_envoi = True
