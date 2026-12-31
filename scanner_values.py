@@ -5,7 +5,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 # --- Réglages ---
-CHAMPIONNATS = ["soccer_epl", "soccer_france_ligue_one", "soccer_spain_la_liga", "basketball_nba"]
+CHAMPIONNATS = ["soccer_epl", "soccer_france_ligue_one", "soccer_spain_la_liga"]
+MARCHES = {"soccer_epl": "h2h,totals"}  # "h2h" seul ailleurs
 SEUIL = 0.02            # alerte à partir de +2 %
 FRAICHEUR_MAX_S = 300   # écart maximal d'horodatage entre Pinnacle et la cote FR
 FRANCAIS = {"winamax_fr", "betclic_fr", "unibet_fr", "pmu_fr"}
@@ -39,33 +40,47 @@ def probas_justes(cotes):
     return {issue: (1 / c) ** k for issue, c in cotes.items()}
 
 
+def marches(bookmaker):
+    """Marchés complets : vainqueur du match et, ligne par ligne, plus/moins (même ligne exigée)."""
+    resultat = []
+    for m in bookmaker["markets"]:
+        maj = heure(m.get("last_update") or bookmaker.get("last_update"))
+        if m["key"] == "h2h":
+            resultat.append(({o["name"]: o["price"] for o in m["outcomes"]}, maj))
+        elif m["key"] == "totals":
+            lignes = {}
+            for o in m["outcomes"]:
+                sens = "Plus de" if o["name"] == "Over" else "Moins de"
+                lignes.setdefault(o["point"], {})[f'{sens} {o["point"]}'] = o["price"]
+            resultat += [(cotes, maj) for cotes in lignes.values() if len(cotes) == 2]
+    return resultat
+
+
 def chercher_values(matchs, maintenant, seuil=SEUIL):
     values = []
     for match in matchs:
         if heure(match["commence_time"]) <= maintenant:
             continue  # pas de live
         books = {b["key"]: b for b in match["bookmakers"]}
-        ref = marche_1n2(books["pinnacle"]) if "pinnacle" in books else None
-        if not ref:
+        if "pinnacle" not in books:
             continue
-        cotes_ref, maj_ref = ref
-        probas = probas_justes(cotes_ref)
+        ref = {}  # issue -> (probabilité juste, horodatage Pinnacle)
+        for cotes, maj in marches(books["pinnacle"]):
+            ref.update({issue: (p, maj) for issue, p in probas_justes(cotes).items()})
         for cle in FRANCAIS & books.keys():
-            marche = marche_1n2(books[cle])
-            if not marche or abs((marche[1] - maj_ref).total_seconds()) > FRAICHEUR_MAX_S:
-                continue
-            for issue, cote in marche[0].items():
-                if issue not in cotes_ref:
-                    continue
-                proba = probas[issue]
-                avantage = cote * proba - 1
-                if avantage >= seuil:
-                    values.append({
-                        "match": f'{match["home_team"]} - {match["away_team"]}',
-                        "debut": match["commence_time"], "book": cle, "pari": issue,
-                        "cote": cote, "juste_cote": round(1 / proba, 3),
-                        "avantage_pct": round(avantage * 100, 2),
-                    })
+            for cotes, maj in marches(books[cle]):
+                for issue, cote in cotes.items():
+                    if issue not in ref or abs((maj - ref[issue][1]).total_seconds()) > FRAICHEUR_MAX_S:
+                        continue
+                    proba = ref[issue][0]
+                    avantage = cote * proba - 1
+                    if avantage >= seuil:
+                        values.append({
+                            "match": f'{match["home_team"]} - {match["away_team"]}',
+                            "debut": match["commence_time"], "book": cle, "pari": issue,
+                            "cote": cote, "juste_cote": round(1 / proba, 3),
+                            "avantage_pct": round(avantage * 100, 2),
+                        })
     return sorted(values, key=lambda v: -v["avantage_pct"])
 
 
@@ -100,7 +115,7 @@ def diagnostic(matchs, compte):
 
 def relever(cle_api, championnat):
     params = urllib.parse.urlencode({"apiKey": cle_api, "regions": "fr,eu",
-                                     "markets": "h2h", "oddsFormat": "decimal"})
+                                     "markets": MARCHES.get(championnat, "h2h"), "oddsFormat": "decimal"})
     url = f"https://api.the-odds-api.com/v4/sports/{championnat}/odds/?{params}"
     with urllib.request.urlopen(url, timeout=30) as r:
         return json.load(r), r.headers.get("x-requests-remaining")

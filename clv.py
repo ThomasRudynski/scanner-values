@@ -60,10 +60,11 @@ def a_relever(ligne, maintenant):
 def cloturer(lignes, matchs, maintenant):
     for match in matchs:
         books = {b["key"]: b for b in match["bookmakers"]}
-        ref = sv.marche_1n2(books["pinnacle"]) if "pinnacle" in books else None
-        if not ref or sv.heure(match["commence_time"]) <= maintenant:
+        if "pinnacle" not in books or sv.heure(match["commence_time"]) <= maintenant:
             continue
-        probas = sv.probas_justes(ref[0])
+        probas = {}
+        for cotes, _ in sv.marches(books["pinnacle"]):
+            probas.update(sv.probas_justes(cotes))
         nom = f'{match["home_team"]} - {match["away_team"]}'
         for l in lignes:
             if (l["match"] == nom and l["pari"] in probas
@@ -92,7 +93,7 @@ def main():
     echec = False
     for championnat in dus:
         params = urllib.parse.urlencode({"apiKey": os.environ["ODDS_API_KEY"].strip(), "regions": "eu",
-                                         "markets": "h2h", "oddsFormat": "decimal",
+                                         "markets": sv.MARCHES.get(championnat, "h2h"), "oddsFormat": "decimal",
                                          "bookmakers": "pinnacle"})
         url = f"https://api.the-odds-api.com/v4/sports/{championnat}/odds/?{params}"
         try:
